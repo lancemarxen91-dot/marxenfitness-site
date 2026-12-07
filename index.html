@@ -99,6 +99,16 @@ a { color: inherit; }
 .goals b { font-weight: 800; font-size: 1.12rem; text-transform: uppercase; letter-spacing: 0.02em; }
 .goals span { color: var(--muted); }
 
+.trio { margin-top: clamp(30px, 5vw, 56px); display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(24px, 4vw, 56px); }
+.trio li { padding-top: 22px; border-top: 1px solid var(--ink); display: grid; gap: 8px; align-content: start; }
+.trio b { font-weight: 800; font-size: 1.25rem; text-transform: uppercase; letter-spacing: 0.01em; line-height: 1.1; }
+.trio span { color: var(--muted); }
+.specs { margin-top: clamp(30px, 5vw, 56px); max-width: 44em; }
+.specs div { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; padding-block: 15px; border-bottom: 1px solid var(--line); }
+.specs dt { color: var(--muted); }
+.specs dd { font-weight: 700; text-align: right; }
+@media (max-width: 900px) { .trio { grid-template-columns: minmax(0, 1fr); } }
+
 .steps { margin-top: clamp(30px, 5vw, 56px); display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); border: 1px solid var(--line); background: var(--bg2); }
 .steps li { padding: clamp(20px, 2.6vw, 32px); border-left: 1px solid var(--line); display: grid; gap: 10px; align-content: start; }
 .steps li:first-child { border-left: 0; }
@@ -209,11 +219,23 @@ a { color: inherit; }
     </div>
   </section>
 
+  <section class="sec" id="why">
+    <div class="wrap">
+      <p class="tag">Why a pair of handles</p>
+      <h2>Small kit, <span class="it">big change.</span></h2>
+      <ul class="trio">
+        <li><b>Palms facing in</b><span>The neutral grip, on a bar that was only ever built for two grips.</span></li>
+        <li><b>Your width</b><span>The two handles are separate, so you set them as close or as wide as your shoulders like.</span></li>
+        <li><b>Goes where you train</b><span>Small enough for a gym bag. On and off the bar in seconds, at home, at the gym or at a park.</span></li>
+      </ul>
+    </div>
+  </section>
+
   <section class="sec" id="lifts">
     <div class="wrap">
       <p class="tag">The lifts</p>
       <h2>One pair, <span class="it">three lifts.</span></h2>
-      <p class="intro">Hook a handle on each side of the bar, set your width, and grip. Move them between a pull-up bar and a barbell in seconds.</p>
+      <p class="intro">Put a handle on each side of the bar, set your width, and grip. Move them between a pull-up bar and a barbell in seconds. They also work for hangs, shrugs and inverted rows.</p>
       <div class="rows">
 
         <div class="row">
@@ -287,6 +309,22 @@ a { color: inherit; }
         <li><b>Load tested</b><span>The load rating on the listing will come from a test report, and we'll publish it.</span></li>
         <li><b>No flex, no creak</b><span>Every sample gets heavy sets of pull-ups and deadlifts before it's approved.</span></li>
       </ul>
+    </div>
+  </section>
+
+  <section class="sec" id="specs">
+    <div class="wrap">
+      <p class="tag">Specs</p>
+      <h2>The numbers, <span class="it">when they're real.</span></h2>
+      <p class="intro">Every figure below gets filled in from the production design and its test report. Nothing is listed until it has been measured.</p>
+      <dl class="specs">
+        <div><dt>Grip position</dt><dd>Neutral, palms facing</dd></div>
+        <div><dt>In the box</dt><dd>One pair</dd></div>
+        <div><dt>Handle diameter</dt><dd>Published at launch</dd></div>
+        <div><dt>Bar sizes it fits</dt><dd>Published at launch</dd></div>
+        <div><dt>Tested load</dt><dd>Published at launch</dd></div>
+        <div><dt>Material</dt><dd>Published at launch</dd></div>
+      </dl>
     </div>
   </section>
 
