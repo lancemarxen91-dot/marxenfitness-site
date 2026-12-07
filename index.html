@@ -157,6 +157,35 @@ button { font: inherit; color: inherit; }
 .foot p { max-width: 58em; }
 .foot p + p { margin-top: 8px; }
 
+/* Plain store styling: sentence case, no decorative type, soft corners. */
+.it { font-family: inherit; font-style: normal; font-weight: inherit; color: inherit; letter-spacing: inherit; font-size: 1em !important; }
+.buy h1 .it { display: inline; }
+.buy h1, .sec h2, .book h2 { text-transform: none; letter-spacing: -0.025em; line-height: 1.05; }
+.buy h1 { font-size: clamp(2rem, 4.2vw, 3rem); }
+.sec h2 { font-size: clamp(1.7rem, 3.6vw, 2.5rem); margin-top: 10px; }
+.book h2 { font-size: clamp(2rem, 5vw, 3.2rem); }
+.book h2 .it { color: inherit; }
+.tag { letter-spacing: 0.02em; text-transform: none; font-size: 0.9rem; font-weight: 700; color: var(--muted); gap: 0; }
+.tag::before { display: none; }
+.btn { text-transform: none; letter-spacing: 0; font-size: 1rem; font-weight: 700; border-radius: 10px; padding: 0.9em 1.5em; }
+.btn-sm { font-size: 0.92rem; padding: 0.65em 1.1em; }
+.nav a { text-transform: none; letter-spacing: 0; font-size: 0.95rem; font-weight: 500; }
+.notice { text-transform: none; letter-spacing: 0; font-size: 0.9rem; font-weight: 600; }
+.mark { font-weight: 800; letter-spacing: 0.04em; font-size: 1.15rem; }
+.pill { border-radius: 999px; border-color: transparent; text-transform: none; letter-spacing: 0; font-size: 0.85rem; font-weight: 700; color: var(--accent); padding: 5px 12px; }
+.pill::before { display: none; }
+.stage, .trust, .uses, .steps { border-radius: 14px; overflow: hidden; }
+.thumbs button { border-radius: 10px; text-transform: none; letter-spacing: 0; font-size: 0.92rem; }
+.stage-cap { text-transform: none; letter-spacing: 0; font-size: 0.88rem; font-weight: 500; }
+.trust b { text-transform: none; letter-spacing: 0; font-size: 0.95rem; }
+.trio b, .checks b, .uses b, .steps b { text-transform: none; letter-spacing: -0.01em; }
+.trio li { border-top-color: var(--line); }
+.uses .k, .steps .now { text-transform: none; letter-spacing: 0; font-size: 0.85rem; }
+.steps .n { font-family: inherit; font-style: normal; font-weight: 800; font-size: 1.4rem; }
+.detail .say { font-family: inherit; font-style: normal; font-weight: 700; font-size: clamp(1.4rem, 2.8vw, 2rem); line-height: 1.25; letter-spacing: -0.02em; }
+.detail .say span { color: inherit; }
+.faq summary::after { color: var(--muted); }
+
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
 @media (max-width: 900px) {
   .nav { display: none; }
@@ -245,7 +274,7 @@ button { font: inherit; color: inherit; }
 
       <div class="buy">
         <p class="tag">Marxen Fitness</p>
-        <h1>Neutral Grip <span class="it">Handles.</span></h1>
+        <h1>Neutral Grip <span class="it">Handles</span></h1>
         <span class="pill">In sample testing</span>
         <p class="one">A pair of handles that go on a pull-up bar or barbell so you can pull with your palms facing each other. <strong>Pull-ups, rows and deadlifts on the bar you already use.</strong></p>
         <div class="price"><b>Price at launch</b><span>Sold as a pair on Amazon US</span></div>
@@ -268,7 +297,7 @@ button { font: inherit; color: inherit; }
   <section class="sec" id="why">
     <div class="wrap">
       <p class="tag">Why a pair of handles</p>
-      <h2>Small kit, <span class="it">big change.</span></h2>
+      <h2>Small kit, <span class="it">big change</span></h2>
       <ul class="trio">
         <li><b>Palms facing in</b><span>The neutral grip, on a bar that was only ever built for two grips.</span></li>
         <li><b>Your width</b><span>The two handles are separate, so you set them as close or as wide as your shoulders like.</span></li>
@@ -295,7 +324,7 @@ button { font: inherit; color: inherit; }
   <section class="sec" id="uses">
     <div class="wrap">
       <p class="tag">Uses</p>
-      <h2>More than <span class="it">a pull-up.</span></h2>
+      <h2>More than <span class="it">a pull-up</span></h2>
       <p class="intro">One pair moves between a pull-up bar and a barbell. Here is what it covers.</p>
       <ul class="uses">
         <li><span class="k">Pull-up bar</span><b>Pull-ups</b><span>Elbows track close to your body. Many lifters find it easier on shoulders, wrists and elbows.</span></li>
@@ -310,8 +339,7 @@ button { font: inherit; color: inherit; }
 
   <section class="sec" id="specs">
     <div class="wrap">
-      <p class="tag">Specs</p>
-      <h2>The numbers, <span class="it">when they're real.</span></h2>
+      <h2>Specifications</h2>
       <p class="intro">Every figure below gets filled in from the production design and its test report. Nothing is listed until it has been measured.</p>
       <dl class="specs">
         <div><dt>Grip position</dt><dd>Neutral, palms facing</dd></div>
@@ -326,8 +354,7 @@ button { font: inherit; color: inherit; }
 
   <section class="sec" id="launch">
     <div class="wrap">
-      <p class="tag">Launch</p>
-      <h2>Where it <span class="it">stands.</span></h2>
+      <h2>Where it stands</h2>
       <ol class="steps">
         <li><span class="n">1</span><b>Factory samples</b><span>Samples requested from several manufacturers.</span><span class="now">Now</span></li>
         <li><span class="n">2</span><b>Testing</b><span>Each sample goes through pull-ups and deadlifts. One design gets picked.</span></li>
@@ -339,8 +366,7 @@ button { font: inherit; color: inherit; }
 
   <section class="sec" id="questions">
     <div class="wrap">
-      <p class="tag">Questions</p>
-      <h2>Before <span class="it">launch.</span></h2>
+      <h2>Questions</h2>
       <div class="faq">
         <details>
           <summary>When can I buy them?</summary>
@@ -372,15 +398,14 @@ button { font: inherit; color: inherit; }
 
   <section class="sec maker" id="maker">
     <div class="wrap">
-      <p class="tag">Who's behind it</p>
-      <h2>Built by <span class="it">Lance Marxen.</span></h2>
+      <h2>Built by Lance Marxen</h2>
       <p class="bio">Lance trains with neutral grip handles for his own pull-ups and deadlifts, and is building the pair he'd want to use: <strong>one that stays put on the bar and holds up under heavy sets.</strong> He also trains clients in person in Miami-Dade. <a href="https://calendar.app.google/BWYzT6n4knN2wDiR7" target="_blank" rel="noopener">Book a free intro session</a>.</p>
     </div>
   </section>
 
   <section class="book" id="follow">
     <div class="wrap">
-      <h2>Be first <span class="it">on the bar.</span></h2>
+      <h2>Be first on the bar</h2>
       <p>Launch news, sample testing and neutral grip training clips go up on Instagram at @jamesmarxen.</p>
       <a class="btn" href="https://www.instagram.com/jamesmarxen/" target="_blank" rel="noopener">Follow the launch</a>
     </div>
