@@ -3,14 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Marxen Fitness | Personal Training in Miami-Dade and Online</title>
-<meta name="description" content="Personal training for busy professionals. In-person sessions at your home or building gym anywhere in Miami-Dade, or online coaching from anywhere. The first 30-minute intro session is free.">
+<title>Marxen Fitness | Neutral Grip Handles</title>
+<meta name="description" content="Neutral grip handles that hook onto a pull-up bar or barbell for palms-facing pull-ups, rows and deadlifts. In testing now, launching on Amazon in 2027.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@1&family=Manrope:wght@400;500;700;800&display=swap" rel="stylesheet">
 <style>
 /* Layout idea: one dark world. Heavy uppercase sans headlines, each finished by an italic serif
-   phrase in the accent blue; numbered method rows alternate text with small example panels. */
+   phrase in the accent blue; one lift per row, text beside a small panel (a drawing or a fact list). */
 :root {
   --bg: #090E19;
   --bg2: #0E1524;
@@ -19,7 +19,10 @@
   --muted: #9AA4B7;
   --dim: #66728A;
   --accent: #4F8DFF;
+  --accent-hi: #73A5FF;
+  --accent-wash: rgba(79, 141, 255, 0.12);
   --on-accent: #07101F;
+  --on-accent-hover: #12203A;
   --sans: "Manrope", "Helvetica Neue", Arial, sans-serif;
   --serif: "Instrument Serif", Georgia, "Times New Roman", serif;
   color-scheme: dark;
@@ -31,14 +34,13 @@ h1, h2, h3, p, ul, ol, dl, dd { margin: 0; }
 ul, ol { padding: 0; list-style: none; }
 a { color: inherit; }
 :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
-[hidden] { display: none !important; }
 .wrap { max-width: 1180px; margin-inline: auto; padding-inline: clamp(18px, 4.5vw, 56px); }
 .it { font-family: var(--serif); font-style: italic; font-weight: 400; text-transform: none; letter-spacing: 0; color: var(--accent); }
 .tag { display: flex; align-items: center; gap: 14px; font-size: 0.74rem; font-weight: 700; letter-spacing: 0.22em; text-transform: uppercase; color: var(--accent); }
 .tag::before { content: ""; width: 36px; height: 1px; background: currentColor; }
 
 .btn { display: inline-flex; align-items: center; justify-content: center; background: var(--accent); color: var(--on-accent); font-weight: 800; font-size: 0.8rem; letter-spacing: 0.14em; text-transform: uppercase; text-decoration: none; padding: 1.15em 1.9em; white-space: nowrap; }
-.btn:hover { background: #73A5FF; }
+.btn:hover { background: var(--accent-hi); }
 .btn-sm { padding: 0.95em 1.3em; font-size: 0.72rem; }
 .link { font-size: 0.78rem; font-weight: 700; letter-spacing: 0.2em; text-transform: uppercase; text-decoration: none; padding-bottom: 6px; border-bottom: 1px solid var(--accent); }
 
@@ -51,7 +53,7 @@ a { color: inherit; }
 
 .hero { background: linear-gradient(118deg, transparent 0 56%, rgba(79, 141, 255, 0.09) 56% 69%, transparent 69% 76%, rgba(79, 141, 255, 0.05) 76% 85%, transparent 85%), var(--bg); border-bottom: 1px solid var(--line); }
 .hero .wrap { padding-block: clamp(48px, 9vw, 120px) clamp(44px, 7vw, 88px); display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 40px; align-items: end; }
-.hero h1 { margin-top: 26px; font-weight: 800; font-size: clamp(2.8rem, 10vw, 7.2rem); line-height: 0.92; letter-spacing: -0.02em; text-transform: uppercase; }
+.hero h1 { margin-top: 26px; font-weight: 800; font-size: clamp(2.8rem, 10vw, 7.2rem); line-height: 0.92; letter-spacing: -0.02em; text-transform: uppercase; text-wrap: balance; }
 .hero h1 .it { display: block; font-size: 1.06em; line-height: 1; padding-top: 0.06em; }
 .lede { margin-top: 30px; max-width: 31em; color: var(--muted); font-size: 1.12rem; }
 .lede strong { color: var(--ink); font-weight: 700; }
@@ -59,21 +61,14 @@ a { color: inherit; }
 .quick { display: grid; gap: 10px; font-size: 0.74rem; font-weight: 700; letter-spacing: 0.2em; text-transform: uppercase; color: var(--muted); text-align: right; }
 .quick b { color: var(--ink); font-weight: 800; }
 
-.facts .wrap { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); }
-.facts .wrap > div { padding: clamp(26px, 4vw, 44px) clamp(14px, 2.4vw, 34px); border-left: 1px solid var(--line); }
-.facts .wrap > div:first-child { border-left: 0; padding-left: 0; }
-.facts b { display: block; font-weight: 800; font-size: clamp(2.4rem, 5.6vw, 4rem); line-height: 1; letter-spacing: -0.03em; font-variant-numeric: tabular-nums; }
-.facts b i { font-style: normal; color: var(--accent); }
-.facts span { display: block; margin-top: 12px; color: var(--muted); font-size: 0.95rem; max-width: 15em; }
-
-.strip { border-block: 1px solid var(--line); }
+.strip { border-bottom: 1px solid var(--line); }
 .strip ul { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px 26px; padding: 22px clamp(18px, 4.5vw, 56px); font-size: 0.8rem; font-weight: 700; letter-spacing: 0.24em; text-transform: uppercase; color: var(--muted); }
 .strip li { display: flex; align-items: center; gap: 26px; }
 .strip li + li::before { content: ""; width: 6px; height: 6px; background: var(--accent); transform: rotate(45deg); }
 
 .sec { padding-block: clamp(64px, 10vw, 132px); }
 .sec + .sec { border-top: 1px solid var(--line); }
-.sec h2 { margin-top: 20px; font-weight: 800; font-size: clamp(2.2rem, 6.4vw, 4.4rem); line-height: 0.98; letter-spacing: -0.02em; text-transform: uppercase; }
+.sec h2 { margin-top: 20px; font-weight: 800; font-size: clamp(2.2rem, 6.4vw, 4.4rem); line-height: 0.98; letter-spacing: -0.02em; text-transform: uppercase; text-wrap: balance; }
 .sec h2 .it { font-size: 1.08em; white-space: nowrap; }
 .intro { margin-top: 20px; max-width: 34em; color: var(--muted); }
 
@@ -84,54 +79,37 @@ a { color: inherit; }
 .rows { margin-top: clamp(36px, 6vw, 72px); }
 .row { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(28px, 6vw, 90px); align-items: center; padding-block: clamp(36px, 6vw, 72px); border-top: 1px solid var(--line); }
 .row:nth-child(even) .row-text { order: 2; }
-.row-text { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 6px clamp(18px, 3vw, 40px); }
-.num { font-family: var(--serif); font-style: italic; font-size: clamp(2.2rem, 4vw, 3.2rem); line-height: 1; color: var(--accent); grid-row: span 3; }
+.row-text { display: grid; gap: 6px; }
 .kicker { font-size: 0.72rem; font-weight: 700; letter-spacing: 0.24em; text-transform: uppercase; color: var(--dim); }
 .row h3 { font-weight: 800; font-size: clamp(1.6rem, 3.6vw, 2.5rem); line-height: 1.02; letter-spacing: -0.01em; text-transform: uppercase; }
 .row-text p { margin-top: 10px; color: var(--muted); max-width: 30em; }
 .row-text p strong { color: var(--ink); }
 
-.panel { background: var(--bg2); border: 1px solid var(--line); padding: clamp(18px, 3vw, 30px); }
+.panel { background: var(--bg2); border: 1px solid var(--line); padding: clamp(18px, 3vw, 30px); min-width: 0; }
 .panel-title { display: flex; justify-content: space-between; gap: 12px; font-size: 0.72rem; font-weight: 700; letter-spacing: 0.2em; text-transform: uppercase; color: var(--dim); }
-.week { margin-top: 16px; display: grid; gap: 12px; }
-.week li { display: grid; grid-template-columns: 3.4ch minmax(0, 1fr) auto; column-gap: 12px; row-gap: 6px; align-items: baseline; font-size: 0.98rem; }
-.week .d { font-weight: 800; }
-.week .m { color: var(--muted); font-size: 0.9rem; font-variant-numeric: tabular-nums; }
-.week .t { grid-column: 1 / -1; height: 5px; background: var(--line); }
-.week .t i { display: block; height: 100%; width: var(--w, 0%); background: var(--dim); }
-.week .lift .t i { background: var(--accent); }
-.total { margin-top: 16px; padding-top: 14px; border-top: 1px solid var(--line); display: flex; justify-content: space-between; gap: 12px; font-weight: 800; font-variant-numeric: tabular-nums; }
+.panel svg { display: block; width: 100%; height: auto; margin-top: 14px; }
 .kv { margin-top: 8px; }
 .kv div { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; padding-block: 14px; border-bottom: 1px solid var(--line); }
 .kv dt { color: var(--muted); }
-.kv dd { font-weight: 800; font-size: 1.25rem; font-variant-numeric: tabular-nums; text-align: right; }
+.kv dd { font-weight: 800; font-size: 1.05rem; text-align: right; }
 .note { margin-top: 14px; color: var(--dim); font-size: 0.88rem; }
-.msgs { margin-top: 16px; display: grid; gap: 12px; }
-.msg { max-width: 88%; padding: 12px 14px; font-size: 0.96rem; line-height: 1.45; border: 1px solid var(--line); }
-.msg small { display: block; margin-bottom: 4px; font-size: 0.68rem; font-weight: 700; letter-spacing: 0.18em; text-transform: uppercase; color: var(--dim); }
-.msg.coach { justify-self: end; background: rgba(79, 141, 255, 0.12); border-color: rgba(79, 141, 255, 0.4); }
 
-.fit { margin-top: clamp(30px, 5vw, 56px); display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 36px clamp(32px, 6vw, 80px); }
-.fit h3 { font-size: 0.78rem; font-weight: 800; letter-spacing: 0.22em; text-transform: uppercase; padding-bottom: 14px; border-bottom: 1px solid var(--ink); }
-.fit .no h3 { color: var(--muted); border-color: var(--dim); }
-.fit li { padding-block: 15px; border-bottom: 1px solid var(--line); }
-.fit .no li { color: var(--muted); }
+.goals { margin-top: clamp(30px, 5vw, 56px); display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 clamp(32px, 6vw, 80px); }
+.goals li { padding-block: 22px; border-top: 1px solid var(--line); display: grid; gap: 6px; }
+.goals b { font-weight: 800; font-size: 1.12rem; text-transform: uppercase; letter-spacing: 0.02em; }
+.goals span { color: var(--muted); }
 
-.plans { margin-top: clamp(30px, 5vw, 56px); display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); border: 1px solid var(--line); background: var(--bg2); }
-.plan { display: flex; flex-direction: column; padding: clamp(22px, 3vw, 38px); border-left: 1px solid var(--line); }
-.plan:first-child { border-left: 0; }
-.plan h3 { font-size: 0.78rem; font-weight: 800; letter-spacing: 0.22em; text-transform: uppercase; color: var(--muted); }
-.plan-price { margin-top: 20px; font-weight: 800; font-size: clamp(3.4rem, 6.4vw, 4.8rem); line-height: 0.9; letter-spacing: -0.04em; font-variant-numeric: tabular-nums; }
-.plan-price .it { display: block; margin-top: 12px; font-size: 0.36em; line-height: 1.1; letter-spacing: 0; }
-.plan-for { margin-top: 18px; color: var(--muted); }
-.plan .incl { margin-top: 20px; flex: 1; border-top: 1px solid var(--line); }
-.plan .btn { margin-top: 28px; white-space: normal; text-align: center; }
-.plans-note { margin-top: 22px; color: var(--dim); font-size: 0.95rem; max-width: 44em; }
-.incl li { padding-block: 14px; border-bottom: 1px solid var(--line); display: flex; gap: 14px; }
-.incl li::before { content: ""; flex: none; width: 7px; height: 7px; margin-top: 0.62em; background: var(--accent); transform: rotate(45deg); }
+.steps { margin-top: clamp(30px, 5vw, 56px); display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); border: 1px solid var(--line); background: var(--bg2); }
+.steps li { padding: clamp(20px, 2.6vw, 32px); border-left: 1px solid var(--line); display: grid; gap: 10px; align-content: start; }
+.steps li:first-child { border-left: 0; }
+.steps .n { font-family: var(--serif); font-style: italic; font-size: 2.2rem; line-height: 1; color: var(--accent); }
+.steps b { font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em; }
+.steps span { color: var(--muted); font-size: 0.98rem; }
+.steps .now { color: var(--accent); font-size: 0.72rem; font-weight: 700; letter-spacing: 0.2em; text-transform: uppercase; }
 
-.coach .bio { margin-top: 24px; max-width: 36em; font-size: 1.15rem; color: var(--muted); }
-.coach .bio strong { color: var(--ink); }
+.maker .bio { margin-top: 24px; max-width: 36em; font-size: 1.15rem; color: var(--muted); }
+.maker .bio strong { color: var(--ink); }
+.maker .bio a { color: var(--ink); text-decoration-color: var(--accent); text-underline-offset: 4px; }
 
 .faq { margin-top: clamp(28px, 4vw, 48px); border-top: 1px solid var(--line); }
 .faq details { border-bottom: 1px solid var(--line); }
@@ -146,10 +124,8 @@ a { color: inherit; }
 .book h2 { font-weight: 800; font-size: clamp(2.6rem, 8.4vw, 6rem); line-height: 0.94; letter-spacing: -0.02em; text-transform: uppercase; }
 .book h2 .it { color: var(--on-accent); font-size: 1.06em; white-space: nowrap; }
 .book p { margin-top: 20px; max-width: 30em; font-size: 1.15rem; font-weight: 500; }
-.book-actions { margin-top: 30px; display: flex; flex-wrap: wrap; align-items: center; gap: 20px 30px; }
-.book .btn { background: var(--on-accent); color: var(--ink); }
-.book .btn:hover { background: #12203A; }
-.book .link { border-color: var(--on-accent); }
+.book .btn { margin-top: 30px; background: var(--on-accent); color: var(--ink); }
+.book .btn:hover { background: var(--on-accent-hover); }
 
 .foot { padding-block: 34px 48px; color: var(--dim); font-size: 0.9rem; }
 .foot p { max-width: 58em; }
@@ -160,16 +136,16 @@ a { color: inherit; }
   .nav { display: none; }
   .hero .wrap { grid-template-columns: minmax(0, 1fr); }
   .quick { text-align: left; grid-auto-flow: column; justify-content: start; gap: 22px; }
-  .facts .wrap { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .facts .wrap > div:nth-child(odd) { border-left: 0; padding-left: 0; }
-  .facts .wrap > div:nth-child(n+3) { border-top: 1px solid var(--line); }
-  .premise .wrap, .row, .plans { grid-template-columns: minmax(0, 1fr); }
-  .plan { border-left: 0; border-top: 1px solid var(--line); }
-  .plan:first-child { border-top: 0; }
+  .premise .wrap, .row { grid-template-columns: minmax(0, 1fr); }
   .row:nth-child(even) .row-text { order: 0; }
+  .steps { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .steps li:nth-child(odd) { border-left: 0; }
+  .steps li:nth-child(n+3) { border-top: 1px solid var(--line); }
 }
 @media (max-width: 560px) {
-  .fit { grid-template-columns: minmax(0, 1fr); }
+  .goals, .steps { grid-template-columns: minmax(0, 1fr); }
+  .steps li { border-left: 0; }
+  .steps li + li { border-top: 1px solid var(--line); }
   .quick { grid-auto-flow: row; gap: 8px; }
   .mark { font-size: 0.92rem; letter-spacing: 0.16em; }
   .head .btn { padding-inline: 1em; letter-spacing: 0.1em; }
@@ -189,12 +165,11 @@ a { color: inherit; }
   <div class="wrap">
     <a class="mark" href="#top">Marxen Fitness</a>
     <nav class="nav" aria-label="Sections">
-      <a href="#method">The method</a>
-      <a href="#fit">Who it's for</a>
-      <a href="#price">Pricing</a>
-      <a href="/contact.html">Contact</a>
+      <a href="#lifts">The lifts</a>
+      <a href="#build">The build</a>
+      <a href="#launch">Launch</a>
     </nav>
-    <a class="btn btn-sm" href="https://calendar.app.google/BWYzT6n4knN2wDiR7" target="_blank" rel="noopener">Free intro session</a>
+    <a class="btn btn-sm" href="https://www.instagram.com/jamesmarxen/" target="_blank" rel="noopener">Follow the launch</a>
   </div>
 </header>
 
@@ -202,125 +177,98 @@ a { color: inherit; }
   <section class="hero">
     <div class="wrap">
       <div>
-        <p class="tag">Personal training for busy professionals</p>
-        <h1>Strength and fat loss <span class="it">on your schedule.</span></h1>
-        <p class="lede">Train in person at your home or building gym, anywhere in Miami-Dade, or follow a coached program online. <strong>No two-hour workouts. No rigid meal plans.</strong> All of it planned around your job.</p>
+        <p class="tag">Neutral grip handles</p>
+        <h1>Any bar, <span class="it">palms facing in.</span></h1>
+        <p class="lede">A pair of handles that hook onto a pull-up bar or barbell, so you can pull with your palms facing each other. <strong>Pull-ups, rows and deadlifts on the bar you already use.</strong> In testing now. Launching on Amazon in 2027.</p>
         <div class="actions">
-          <a class="btn" href="https://calendar.app.google/BWYzT6n4knN2wDiR7" target="_blank" rel="noopener">Book a free intro session</a>
-          <a class="link" href="#price">See pricing</a>
+          <a class="btn" href="https://www.instagram.com/jamesmarxen/" target="_blank" rel="noopener">Follow the launch</a>
+          <a class="link" href="#lifts">See how they're used</a>
         </div>
       </div>
       <ul class="quick">
-        <li><b>In person</b> or online</li>
-        <li><b>All of</b> Miami-Dade</li>
-        <li><b>Free</b> first session</li>
+        <li><b>Pull-up bar</b> or barbell</li>
+        <li><b>Hooks on,</b> lifts off</li>
+        <li><b>Sold</b> as a pair</li>
       </ul>
-    </div>
-  </section>
-
-  <section class="facts" aria-label="The program in numbers">
-    <div class="wrap">
-      <div><b>3<i>x</i></b><span>Lifting sessions a week, sized to the time you have.</span></div>
-      <div><b>3:40</b><span>Hours of training and check-in in the example week below.</span></div>
-      <div><b>1<i>:</i>1</b><span>Your own coach reviews your week and adjusts the plan.</span></div>
-      <div><b><i>$</i>0</b><span>For your first session, a 30-minute intro.</span></div>
     </div>
   </section>
 
   <div class="strip">
     <ul>
-      <li>The first session is free</li>
-      <li>Your home or building gym</li>
-      <li>All of Miami-Dade</li>
-      <li>Online from anywhere</li>
+      <li>Pull-ups</li>
+      <li>Rows</li>
+      <li>Deadlifts</li>
+      <li>Fits in a gym bag</li>
     </ul>
   </div>
 
   <section class="sec premise">
     <div class="wrap">
       <p class="tag">The premise</p>
-      <p class="say">Most plans assume a life you don't have: two free hours a day and a fridge full of prepped meals. This one <span>starts from your calendar</span> and builds the training and the eating around it.</p>
+      <p class="say">A straight bar gives you two grips: palms away or palms toward you. The third one, <span>palms facing each other</span>, usually takes a special bar your gym may not have. These handles add it to any bar.</p>
     </div>
   </section>
 
-  <section class="sec" id="method">
+  <section class="sec" id="lifts">
     <div class="wrap">
-      <p class="tag">The method</p>
-      <h2>What you get, <span class="it">every week.</span></h2>
-      <p class="intro">The same method in person and online. In person, most of it happens at your sessions. Online, it runs through your program, your weekly check-in and messages.</p>
+      <p class="tag">The lifts</p>
+      <h2>One pair, <span class="it">three lifts.</span></h2>
+      <p class="intro">Hook a handle on each side of the bar, set your width, and grip. Move them between a pull-up bar and a barbell in seconds.</p>
       <div class="rows">
 
         <div class="row">
           <div class="row-text">
-            <span class="num">01</span>
-            <span class="kicker">Training</span>
-            <h3>A program built for your week</h3>
-            <p>Sessions sized to the time you have and the equipment you can reach. In person, Lance runs each session with you. Online, you follow the program and send videos. <strong>The program changes as you get stronger.</strong></p>
+            <span class="kicker">Pull-ups</span>
+            <h3>The grip many lifters find easiest on the shoulders</h3>
+            <p>With palms facing each other, your elbows track close to your body instead of flaring out. A lot of people find that more comfortable on shoulders, wrists and elbows than a straight-bar pull-up. <strong>You choose the width.</strong></p>
           </div>
           <div class="panel">
-            <p class="panel-title"><span>An example week</span><span>Sample</span></p>
-            <ol class="week">
-              <li class="lift"><span class="d">Mon</span><span>Lift A: squat, press, row</span><span class="m">50 min</span><span class="t"><i style="--w:100%"></i></span></li>
-              <li><span class="d">Tue</span><span>Walk</span><span class="m">30 min</span><span class="t"><i style="--w:60%"></i></span></li>
-              <li class="lift"><span class="d">Wed</span><span>Lift B: deadlift, bench, pull-ups</span><span class="m">50 min</span><span class="t"><i style="--w:100%"></i></span></li>
-              <li><span class="d">Thu</span><span>Walk</span><span class="m">30 min</span><span class="t"><i style="--w:60%"></i></span></li>
-              <li class="lift"><span class="d">Fri</span><span>Lift C: split squat, overhead press, carries</span><span class="m">50 min</span><span class="t"><i style="--w:100%"></i></span></li>
-              <li><span class="d">Sat</span><span>Rest, or a sport you enjoy</span><span class="m">0 min</span><span class="t"><i style="--w:0%"></i></span></li>
-              <li><span class="d">Sun</span><span>Weekly check-in</span><span class="m">10 min</span><span class="t"><i style="--w:20%"></i></span></li>
-            </ol>
-            <p class="total"><span>Total for the week</span><span>3 hr 40 min</span></p>
+            <p class="panel-title"><span>On a pull-up bar</span><span>Front view</span></p>
+            <svg viewBox="0 0 420 230" role="img" aria-label="Drawing of two handles hooked over a straight bar, each hanging below it with the grip pointing toward you.">
+              <rect x="20" y="52" width="380" height="22" rx="11" fill="#1E2A40"/>
+              <text x="20" y="38" fill="#9AA4B7" font-family="Manrope, Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="2">BAR</text>
+              <g fill="none" stroke="#4F8DFF" stroke-width="9" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M118 96 V58 a17 17 0 0 1 34 0 V150"/>
+                <path d="M268 150 V58 a17 17 0 0 1 34 0 V96"/>
+              </g>
+              <circle cx="152" cy="170" r="21" fill="#0E1524" stroke="#F3F1EA" stroke-width="5"/>
+              <circle cx="268" cy="170" r="21" fill="#0E1524" stroke="#F3F1EA" stroke-width="5"/>
+              <text x="60" y="118" fill="#9AA4B7" font-family="Manrope, Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="2">HOOK</text>
+              <text x="210" y="218" text-anchor="middle" fill="#9AA4B7" font-family="Manrope, Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="2">GRIPS, SEEN END ON</text>
+            </svg>
+            <p class="note">A simple drawing of the idea. The final shape comes out of sample testing.</p>
           </div>
         </div>
 
         <div class="row">
           <div class="row-text">
-            <span class="num">02</span>
-            <span class="kicker">Nutrition</span>
-            <h3>Targets, without a rigid meal plan</h3>
-            <p>Calorie and protein targets built from foods you already eat, with a plan for restaurants, travel and long days. <strong>Easier to keep up than a fixed menu.</strong></p>
+            <span class="kicker">Deadlifts</span>
+            <h3>A trap bar feel on a straight bar</h3>
+            <p>The handles sit an inch or two above the bar and turn your hands to face each other. That shortens the reach to the bar and makes it easier to keep your lats tight, <strong>which helps if mobility limits your setup.</strong></p>
           </div>
           <div class="panel">
-            <p class="panel-title"><span>Daily targets</span><span>Example</span></p>
+            <p class="panel-title"><span>What changes</span><span>Barbell</span></p>
             <dl class="kv">
-              <div><dt>Calories</dt><dd>2,300</dd></div>
-              <div><dt>Protein</dt><dd>170 g</dd></div>
-              <div><dt>Steps</dt><dd>8,000</dd></div>
+              <div><dt>Hand position</dt><dd>Palms facing each other</dd></div>
+              <div><dt>Grip height</dt><dd>A little above the bar</dd></div>
+              <div><dt>The bar</dt><dd>The one you already load</dd></div>
             </dl>
-            <p class="note">Example numbers. Yours are set from your intake and adjusted as you go.</p>
           </div>
         </div>
 
         <div class="row">
           <div class="row-text">
-            <span class="num">03</span>
-            <span class="kicker">Accountability</span>
-            <h3>A check-in every week</h3>
-            <p>Once a week you send your numbers and notes. Your coach reviews them and <strong>adjusts training and nutrition for the week ahead.</strong></p>
+            <span class="kicker">Rows</span>
+            <h3>Barbell rows with a neutral grip</h3>
+            <p>Hook the handles on a barbell for bent-over rows, or hang them from a rack-height bar for inverted rows. <strong>Same pair, no extra attachments.</strong></p>
           </div>
           <div class="panel">
-            <p class="panel-title"><span>Sunday check-in</span><span>Example</span></p>
+            <p class="panel-title"><span>Where they hook</span><span>Any of these</span></p>
             <dl class="kv">
-              <div><dt>Sessions done</dt><dd>3 of 3</dd></div>
-              <div><dt>Protein target hit</dt><dd>6 of 7 days</dd></div>
-              <div><dt>Sleep</dt><dd>4 of 5</dd></div>
+              <div><dt>Pull-up bar</dt><dd>Pull-ups, hangs</dd></div>
+              <div><dt>Barbell on the floor</dt><dd>Deadlifts, rows</dd></div>
+              <div><dt>Barbell in a rack</dt><dd>Inverted rows</dd></div>
             </dl>
-            <p class="note">Coach's change for next week: add 5 lb to the squat and move Friday's lift to Saturday for travel.</p>
-          </div>
-        </div>
-
-        <div class="row">
-          <div class="row-text">
-            <span class="num">04</span>
-            <span class="kicker">Coaching</span>
-            <h3>Feedback between check-ins</h3>
-            <p>Send a video of a lift and get specific cues back. Questions come up on a Tuesday, not only on check-in day, so <strong>message your coach when they do.</strong></p>
-          </div>
-          <div class="panel">
-            <p class="panel-title"><span>Messages</span><span>Example</span></p>
-            <div class="msgs">
-              <p class="msg"><small>Client</small>Squat video from today. The last rep felt off.</p>
-              <p class="msg coach"><small>Coach</small>Depth looks good. Your knees drift in on rep five. Push them out over your toes and slow the way down.</p>
-            </div>
           </div>
         </div>
 
@@ -328,148 +276,83 @@ a { color: inherit; }
     </div>
   </section>
 
-  <section class="sec" id="fit">
+  <section class="sec" id="build">
     <div class="wrap">
-      <p class="tag">The fit</p>
-      <h2>Who this <span class="it">is for.</span></h2>
-      <div class="fit">
-        <div>
-          <h3>A good fit</h3>
-          <ul>
-            <li>You work full time and your calendar is rarely your own.</li>
-            <li>You are roughly 30 to 50 and want to be leaner and stronger than you are now.</li>
-            <li>You have tried programs that assumed two free hours a day.</li>
-            <li>You want someone checking your work every week.</li>
-          </ul>
-        </div>
-        <div class="no">
-          <h3>Not a fit</h3>
-          <ul>
-            <li>You want a crash diet or a 30-day transformation.</li>
-            <li>You need treatment for an injury or a medical condition. See your doctor or physical therapist first.</li>
-            <li>You want in-person sessions outside Miami-Dade. Online coaching is the option there.</li>
-          </ul>
-        </div>
-      </div>
+      <p class="tag">The build</p>
+      <h2>What we're <span class="it">testing for.</span></h2>
+      <p class="intro">The handles are in sample testing. These are the standards a sample has to meet before it carries the Marxen name.</p>
+      <ul class="goals">
+        <li><b>Stays put on the bar</b><span>The handle should not slide or twist mid-rep. That matters most on pull-ups, and it still helps on deadlifts.</span></li>
+        <li><b>Fits real bars</b><span>Tested on standard pull-up bars and Olympic barbells. Exact bar sizes will be listed at launch.</span></li>
+        <li><b>Load tested</b><span>The load rating on the listing will come from a test report, and we'll publish it.</span></li>
+        <li><b>No flex, no creak</b><span>Every sample gets heavy sets of pull-ups and deadlifts before it's approved.</span></li>
+      </ul>
     </div>
   </section>
 
-  <section class="sec" id="price">
+  <section class="sec" id="launch">
     <div class="wrap">
-      <p class="tag">Pricing</p>
-      <h2>Three ways <span class="it">to train.</span></h2>
-      <p class="intro">Every option starts with a free 30-minute intro session. Pay by the session in person or month to month online.</p>
-      <div class="plans">
-
-        <article class="plan">
-          <h3>In person, 1 on 1</h3>
-          <p class="plan-price">$90 <span class="it">a session</span></p>
-          <p class="plan-for">You and Lance, with his full attention on your lifts.</p>
-          <ul class="incl">
-            <li>At your home or building gym, anywhere in Miami-Dade</li>
-            <li>Lance runs the session and coaches your form</li>
-            <li>A program built around your schedule and goals</li>
-            <li>Nutrition targets to follow between sessions</li>
-          </ul>
-          <a class="btn" href="https://calendar.app.google/BWYzT6n4knN2wDiR7" target="_blank" rel="noopener">Book a free intro session</a>
-        </article>
-
-        <article class="plan">
-          <h3>In person, with a partner</h3>
-          <p class="plan-price">$60 <span class="it">a person, per session</span></p>
-          <p class="plan-for">Train with a partner, a friend or a coworker.</p>
-          <ul class="incl">
-            <li>Two people, $120 a session in total</li>
-            <li>At your home or building gym, anywhere in Miami-Dade</li>
-            <li>Each of you works at your own level</li>
-            <li>Nutrition targets for both of you</li>
-          </ul>
-          <a class="btn" href="https://calendar.app.google/BWYzT6n4knN2wDiR7" target="_blank" rel="noopener">Book a free intro session</a>
-        </article>
-
-        <article class="plan">
-          <h3>Online coaching</h3>
-          <p class="plan-price">$250 <span class="it">a month</span></p>
-          <p class="plan-for">A full program you follow on your own schedule, from anywhere.</p>
-          <ul class="incl">
-            <li>Training program built around your schedule and equipment</li>
-            <li>Calorie and protein targets built from foods you already eat</li>
-            <li>A check-in every week, with changes for the week ahead</li>
-            <li>Feedback on your lift videos and messaging between check-ins</li>
-          </ul>
-          <a class="btn" href="https://calendar.app.google/BWYzT6n4knN2wDiR7" target="_blank" rel="noopener">Book a free intro session</a>
-        </article>
-
-      </div>
-      <p class="plans-note">No sign-up fee and no long contract. Online coaching is billed month to month.</p>
+      <p class="tag">Launch</p>
+      <h2>Where it <span class="it">stands.</span></h2>
+      <ol class="steps">
+        <li><span class="n">1</span><b>Factory samples</b><span>Samples requested from several manufacturers.</span><span class="now">Now</span></li>
+        <li><span class="n">2</span><b>Testing</b><span>Each sample goes through pull-ups and deadlifts. One design gets picked.</span></li>
+        <li><span class="n">3</span><b>First production run</b><span>A first batch is made and shipped to Amazon's warehouses.</span></li>
+        <li><span class="n">4</span><b>On sale</b><span>Available on Amazon in the US, targeted for spring 2027.</span></li>
+      </ol>
     </div>
   </section>
 
-  <section class="sec coach" id="coach">
+  <section class="sec maker" id="maker">
     <div class="wrap">
-      <p class="tag">Your coach</p>
-      <h2>Coached by <span class="it">Lance Marxen.</span></h2>
-      <p class="bio">Lance earned his first personal training certification at 19, <strong>14 years ago.</strong> He coaches the way he trains: <strong>strength work you can recover from, eating you can keep up,</strong> and a weekly review that catches small problems early. He trains clients in person across Miami-Dade and online everywhere else.</p>
+      <p class="tag">Who's behind it</p>
+      <h2>Built by <span class="it">Lance Marxen.</span></h2>
+      <p class="bio">Lance trains with neutral grip handles for his own pull-ups and deadlifts, and is building the pair he'd want to use: <strong>one that locks to the bar and holds up under heavy sets.</strong> He also trains clients in person in Miami-Dade. <a href="https://calendar.app.google/BWYzT6n4knN2wDiR7" target="_blank" rel="noopener">Book a free intro session</a>.</p>
     </div>
   </section>
 
   <section class="sec" id="questions">
     <div class="wrap">
       <p class="tag">Questions</p>
-      <h2>Before you <span class="it">book.</span></h2>
+      <h2>Before <span class="it">launch.</span></h2>
       <div class="faq">
         <details>
-          <summary>What happens in the free intro session?</summary>
-          <p>Thirty minutes with Lance, by video or in person in Miami-Dade. You go over your schedule, your training history and your goals, and you leave with a starting plan. There is no charge and no obligation to continue.</p>
+          <summary>When can I buy them?</summary>
+          <p>The target is spring 2027. The date depends on sample testing and the first production run, so it may move. Follow @jamesmarxen on Instagram and you'll see it the day they go live.</p>
         </details>
         <details>
-          <summary>Where do in-person sessions happen?</summary>
-          <p>At your home or in your building's gym, anywhere in Miami-Dade. Tell Lance what equipment you have and the sessions are planned around it. Some buildings ask outside trainers to register first, so check with your front desk.</p>
+          <summary>Where will they be sold?</summary>
+          <p>On Amazon in the US first, shipped from Amazon's warehouses.</p>
         </details>
         <details>
-          <summary>Do I need a gym membership?</summary>
-          <p>No. In-person sessions use your home setup or your building's gym. Online, a gym gives you the most options, but a home setup with dumbbells or a barbell works, and so does a hotel gym when you travel. Your program is written for the equipment you have.</p>
+          <summary>Will they fit my bar?</summary>
+          <p>They're being tested on standard pull-up bars and Olympic barbells. The exact bar diameters they fit will be on the listing at launch.</p>
         </details>
         <details>
-          <summary>How much time does it take?</summary>
-          <p>Most plans run three to four hours a week, including walks and the weekly check-in. If you have less time, the plan is built for less.</p>
+          <summary>How much weight do they hold?</summary>
+          <p>The load rating will come from a test report on the production design, and it will be published on the listing. No number is promised before that test.</p>
         </details>
         <details>
-          <summary>I travel for work. Will this still work?</summary>
-          <p>Yes. Tell your coach your travel days and you get hotel-gym or no-equipment sessions, plus a plan for eating on the road.</p>
-        </details>
-        <details>
-          <summary>Will I get a meal plan?</summary>
-          <p>You get calorie and protein targets and a simple structure built from foods you already eat. That is easier to keep up than a fixed menu.</p>
-        </details>
-        <details>
-          <summary>I have not lifted in years. Is that a problem?</summary>
-          <p>No. The first weeks start light and build from where you are.</p>
-        </details>
-        <details>
-          <summary>Is this medical advice?</summary>
-          <p>No. Marxen Fitness provides general fitness and nutrition coaching. It does not diagnose or treat medical conditions, and it is not a substitute for care from a doctor or a licensed dietitian. If you have a medical condition, check with your doctor before you start.</p>
+          <summary>Are these medical devices?</summary>
+          <p>No. They are training equipment. Many lifters find a neutral grip more comfortable, but nothing here is medical advice. If you have an injury, check with your doctor or physical therapist before training.</p>
         </details>
       </div>
     </div>
   </section>
 
-  <section class="book" id="book">
+  <section class="book" id="follow">
     <div class="wrap">
-      <h2>Your first session <span class="it">is free.</span></h2>
-      <p>Thirty minutes, by video or in person in Miami-Dade, to go over your schedule and goals and map out a starting plan. Pick a weekday evening or a weekend morning.</p>
-      <div class="book-actions">
-        <a class="btn" href="https://calendar.app.google/BWYzT6n4knN2wDiR7" target="_blank" rel="noopener">Book a free intro session</a>
-        <a class="link" href="/contact.html">Or send a message</a>
-      </div>
+      <h2>Be first <span class="it">on the bar.</span></h2>
+      <p>Launch news, sample testing and neutral grip training clips go up on Instagram at @jamesmarxen.</p>
+      <a class="btn" href="https://www.instagram.com/jamesmarxen/" target="_blank" rel="noopener">Follow the launch</a>
     </div>
   </section>
 </main>
 
 <footer class="foot">
   <div class="wrap">
-    <p>&copy; 2026 Marxen Fitness. In person in Miami-Dade County, Florida, and online. <a href="/contact.html">Contact</a></p>
-    <p>Marxen Fitness provides general fitness and nutrition coaching. It is not medical advice. Lance Marxen is not a licensed dietitian or nutritionist. Panels marked example or sample are illustrations, not client results.</p>
+    <p>&copy; 2026 Marxen Fitness. Miami, Florida.</p>
+    <p>The handles are in development. Design, timing and details may change before launch. Marxen Fitness sells training equipment and does not give medical advice.</p>
   </div>
 </footer>
 
