@@ -186,6 +186,19 @@ button { font: inherit; color: inherit; }
 .detail .say span { color: inherit; }
 .faq summary::after { color: var(--muted); }
 
+/* Founder photos: one large shot and four lifts in a block. Black and white so three gyms read as one set; delete the filter line for color. */
+.shots { margin: clamp(30px, 5vw, 56px) 0 0; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) minmax(0, 2.17fr); gap: 12px; }
+.shots img { display: block; width: 100%; height: 100%; aspect-ratio: 3 / 4; object-fit: cover; border-radius: 14px; background: var(--bg2); }
+.shots img { filter: grayscale(1) contrast(1.06); }
+.shots .lead { grid-column: 3; grid-row: 1 / span 2; position: relative; }
+.shots .lead img { position: absolute; inset: 0; aspect-ratio: auto; }
+.shots figcaption { grid-column: 1 / -1; margin-top: 6px; color: var(--dim); font-size: 0.88rem; }
+@media (max-width: 700px) {
+  .shots { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 10px; }
+  .shots .lead { grid-column: 1 / -1; grid-row: auto; }
+  .shots .lead img { position: static; height: auto; aspect-ratio: 4 / 5; }
+}
+
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
 @media (max-width: 900px) {
   .nav { display: none; }
@@ -224,6 +237,7 @@ button { font: inherit; color: inherit; }
     <a class="mark" href="#top">Marxen Fitness</a>
     <nav class="nav" aria-label="Sections">
       <a href="#why">Why</a>
+      <a href="#maker">About</a>
       <a href="#uses">Uses</a>
       <a href="#specs">Specs</a>
       <a href="#questions">FAQ</a>
@@ -321,6 +335,21 @@ button { font: inherit; color: inherit; }
     </div>
   </section>
 
+  <section class="sec maker" id="maker">
+    <div class="wrap">
+      <h2>Built by Lance Marxen</h2>
+      <p class="bio">Lance trains with neutral grip handles for his own pull-ups and deadlifts, and is building the pair he'd want to use: <strong>one that stays put on the bar and holds up under heavy sets.</strong> He also trains clients in person in Miami-Dade. <a href="https://calendar.app.google/BWYzT6n4knN2wDiR7" target="_blank" rel="noopener">Book a free intro session</a>.</p>
+      <figure class="shots">
+        <div class="lead"><img src="lance-clean-setup.jpg" width="684" height="855" alt="Lance Marxen gripping a loaded barbell at the start of a clean." loading="lazy" decoding="async"></div>
+        <img src="lance-snatch.jpg" width="720" height="960" alt="Lance catching a snatch in a deep squat with the bar overhead." loading="lazy" decoding="async">
+        <img src="lance-clean-and-jerk.jpg" width="680" height="907" alt="Lance in a split stance with the bar locked out overhead." loading="lazy" decoding="async">
+        <img src="lance-deadlift.jpg" width="676" height="901" alt="Lance standing tall at the top of a deadlift, hands at his sides." loading="lazy" decoding="async">
+        <img src="lance-pull-up.jpg" width="720" height="960" alt="Lance at the top of a pull-up on a gym rack." loading="lazy" decoding="async">
+        <figcaption>Snatches, cleans, deadlifts and pull-ups. Stills from Lance's own training videos, so the handles aren't in these shots.</figcaption>
+      </figure>
+    </div>
+  </section>
+
   <section class="sec" id="uses">
     <div class="wrap">
       <p class="tag">Uses</p>
@@ -393,13 +422,6 @@ button { font: inherit; color: inherit; }
           <p>No. They are training equipment. Many lifters find a neutral grip more comfortable, but nothing here is medical advice. If you have an injury, check with your doctor or physical therapist before training.</p>
         </details>
       </div>
-    </div>
-  </section>
-
-  <section class="sec maker" id="maker">
-    <div class="wrap">
-      <h2>Built by Lance Marxen</h2>
-      <p class="bio">Lance trains with neutral grip handles for his own pull-ups and deadlifts, and is building the pair he'd want to use: <strong>one that stays put on the bar and holds up under heavy sets.</strong> He also trains clients in person in Miami-Dade. <a href="https://calendar.app.google/BWYzT6n4knN2wDiR7" target="_blank" rel="noopener">Book a free intro session</a>.</p>
     </div>
   </section>
 
