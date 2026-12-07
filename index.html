@@ -4,247 +4,206 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Marxen Fitness | Neutral Grip Handles</title>
-<meta name="description" content="Marxen Neutral Grip Handles: a pair of handles for palms-facing pull-ups, rows and deadlifts on the bar you already use. In sample testing, launching on Amazon US in 2027.">
+<meta name="description" content="Marxen Neutral Grip Handles: a pair of hook-on handles for palms-facing pull-ups, rows and deadlifts on the bar you already use. In sample testing, launching on Amazon US in spring 2027.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@1&family=Manrope:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&display=swap" rel="stylesheet">
 <style>
-/* Layout idea: a store product page in one dark world. Status bar, then the product block
-   (drawing gallery left, name, status, price line and specs right), then benefits, uses, specs, FAQ. */
-:root {
-  --bg: #FFFFFF;
-  --bg2: #F4F6F9;
-  --line: #DFE3EA;
-  --ink: #0D1118;
-  --muted: #4B5565;
-  --dim: #727C8C;
-  --shape: #C3CAD6;
-  --accent: #1D5BD8;
-  --accent-hi: #1648B0;
-  --accent-wash: rgba(29, 91, 216, 0.08);
-  --on-accent: #FFFFFF;
-  --on-accent-hover: #E6EDFB;
-  --head-bg: rgba(255, 255, 255, 0.94);
-  --sans: "Manrope", "Helvetica Neue", Arial, sans-serif;
-  --serif: "Instrument Serif", Georgia, "Times New Roman", serif;
-  color-scheme: light;
-}
+/* Store product page: announcement bar, gallery and buy box, spec band, feature rows, uses, steps, specs, FAQ.
+   One typeface (Archivo): wide and heavy for headlines, normal width for reading. Product images are drawn live from a 3D concept model. */
+:root { --ink: #121315; --paper: #fff; --stage: #ededea; --soft: #f5f5f2; --line: #dcdcd7; --muted: #56585c; --dim: #808286; --blue: #1f4fd8; --blue2: #173fb4; --night: #0f1012; --pad: clamp(18px, 4.5vw, 56px); }
 *, *::before, *::after { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
-body { margin: 0; background: var(--bg); color: var(--ink); font-family: var(--sans); font-size: 1.0625rem; line-height: 1.6; }
-h1, h2, h3, p, ul, ol, dl, dd { margin: 0; }
+body { margin: 0; background: var(--paper); color: var(--ink); font-family: Archivo, "Helvetica Neue", Arial, sans-serif; font-size: 1.0625rem; line-height: 1.55; }
+h1, h2, h3, p, ul, ol, dl, dd, figure { margin: 0; }
 ul, ol { padding: 0; list-style: none; }
 a { color: inherit; }
-button { font: inherit; color: inherit; }
+img { display: block; max-width: 100%; }
 [hidden] { display: none !important; }
-:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
-.wrap { max-width: 1180px; margin-inline: auto; padding-inline: clamp(18px, 4.5vw, 56px); }
-.it { font-family: var(--serif); font-style: italic; font-weight: 400; text-transform: none; letter-spacing: 0; color: var(--accent); }
-.tag { display: flex; align-items: center; gap: 14px; font-size: 0.74rem; font-weight: 700; letter-spacing: 0.22em; text-transform: uppercase; color: var(--accent); }
-.tag::before { content: ""; width: 36px; height: 1px; background: currentColor; }
+section[id] { scroll-margin-top: 64px; }
+:focus-visible { outline: 2px solid var(--blue); outline-offset: 3px; }
+.wrap { max-width: 1240px; margin-inline: auto; padding-inline: var(--pad); }
+.disp { font-stretch: 125%; font-weight: 800; text-transform: uppercase; letter-spacing: -0.015em; line-height: 0.98; text-wrap: balance; }
+.lab { font-size: 0.78rem; font-weight: 600; letter-spacing: 0.09em; text-transform: uppercase; }
 
-.btn { display: inline-flex; align-items: center; justify-content: center; background: var(--accent); color: var(--on-accent); font-weight: 800; font-size: 0.8rem; letter-spacing: 0.14em; text-transform: uppercase; text-decoration: none; padding: 1.15em 1.9em; white-space: nowrap; }
-.btn:hover { background: var(--accent-hi); }
-.btn-sm { padding: 0.95em 1.3em; font-size: 0.72rem; }
-.btn-wide { width: 100%; }
+.btn { display: inline-flex; align-items: center; justify-content: center; background: var(--blue); color: #fff; font-stretch: 112%; font-weight: 800; font-size: 0.92rem; letter-spacing: 0.06em; text-transform: uppercase; text-decoration: none; padding: 1.1em 1.8em; border-radius: 4px; white-space: nowrap; }
+.btn:hover { background: var(--blue2); }
+.btn-big { width: 100%; min-height: 62px; font-size: 1.02rem; }
+.btn-sm { padding: 0.8em 1.15em; font-size: 0.78rem; }
+.btn-inv { background: #fff; color: var(--ink); }
+.btn-inv:hover { background: #e7e7e3; }
 
-.notice { background: var(--accent); color: var(--on-accent); font-size: 0.76rem; font-weight: 800; letter-spacing: 0.16em; text-transform: uppercase; text-align: center; }
-.notice .wrap { padding-block: 9px; }
+.bar { background: var(--night); color: #fff; text-align: center; font-size: 0.86rem; font-weight: 500; }
+.bar .wrap { padding-block: 9px; }
 
-.head { position: sticky; top: 0; z-index: 5; background: var(--head-bg); backdrop-filter: blur(8px); border-bottom: 1px solid var(--line); }
-.head .wrap { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding-block: 12px; }
-.mark { font-weight: 500; font-size: 1.05rem; letter-spacing: 0.2em; text-transform: uppercase; text-decoration: none; }
-.nav { display: flex; gap: 34px; }
-.nav a { font-size: 0.72rem; font-weight: 700; letter-spacing: 0.22em; text-transform: uppercase; text-decoration: none; color: var(--muted); }
+.head { position: sticky; top: 0; z-index: 20; background: rgba(255, 255, 255, 0.96); backdrop-filter: blur(8px); border-bottom: 1px solid var(--line); }
+.head .wrap { display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: 16px; padding-block: 13px; }
+.nav { display: flex; gap: 26px; }
+.nav a { font-size: 0.92rem; font-weight: 500; text-decoration: none; color: var(--muted); }
 .nav a:hover { color: var(--ink); }
+.mark { font-stretch: 125%; font-weight: 900; font-size: 1.35rem; letter-spacing: 0.01em; text-transform: uppercase; text-decoration: none; white-space: nowrap; }
+.head .btn { justify-self: end; }
 
-/* Product block */
-.pdp { border-bottom: 1px solid var(--line); }
-.pdp .wrap { padding-block: clamp(28px, 5vw, 64px); display: grid; grid-template-columns: minmax(0, 11fr) minmax(0, 9fr); gap: clamp(28px, 5vw, 72px); align-items: start; }
-.gallery { min-width: 0; }
-.stage { background: var(--bg2); border: 1px solid var(--line); padding: clamp(14px, 2.4vw, 28px); }
-.stage svg { display: block; width: 100%; height: auto; }
-.stage svg rect { fill: var(--shape); }
-.stage svg text { fill: var(--muted); }
-.stage svg g { stroke: var(--accent); }
-.stage svg circle { fill: var(--bg); stroke: var(--ink); }
-.stage-cap { margin-top: 10px; display: flex; justify-content: space-between; gap: 12px; font-size: 0.72rem; font-weight: 700; letter-spacing: 0.2em; text-transform: uppercase; color: var(--dim); }
-.thumbs { margin-top: 12px; display: flex; gap: 12px; }
-.thumbs button { flex: 1 1 0; min-width: 0; background: var(--bg2); border: 1px solid var(--line); padding: 12px 10px; cursor: pointer; font-size: 0.72rem; font-weight: 700; letter-spacing: 0.18em; text-transform: uppercase; color: var(--muted); }
-.thumbs button[aria-pressed="true"] { border-color: var(--accent); color: var(--ink); }
-.draw-note { margin-top: 12px; color: var(--dim); font-size: 0.88rem; }
+.pdp .wrap { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: clamp(28px, 4.5vw, 64px); align-items: start; padding-block: clamp(22px, 3.6vw, 44px) clamp(36px, 5vw, 64px); }
+.stage { position: relative; aspect-ratio: 4 / 3; background: var(--stage); border-radius: 6px; overflow: hidden; }
+.stage canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; touch-action: pan-y; cursor: grab; }
+.stage canvas:active { cursor: grabbing; }
+.chip { position: absolute; left: 14px; top: 14px; background: #fff; border: 1px solid var(--line); border-radius: 3px; padding: 5px 9px; pointer-events: none; }
+.hint { position: absolute; right: 14px; bottom: 12px; color: var(--dim); font-size: 0.82rem; pointer-events: none; }
+.stage.off::after { content: "The 3D preview is not available on this device."; position: absolute; inset: 0; display: grid; place-items: center; padding: 24px; text-align: center; color: var(--dim); font-size: 0.95rem; }
+.stage.off .hint { display: none; }
+.thumbs { margin-top: 10px; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 10px; }
+.thumbs button { aspect-ratio: 4 / 3; padding: 0; border: 1px solid var(--line); border-radius: 4px; background: var(--stage) center / cover no-repeat; cursor: pointer; }
+.thumbs button[aria-pressed="true"] { border-color: var(--ink); box-shadow: inset 0 0 0 1px var(--ink); }
+.note { margin-top: 12px; color: var(--dim); font-size: 0.88rem; }
 
-.buy { min-width: 0; display: grid; gap: 18px; }
-.buy h1 { font-weight: 800; font-size: clamp(2.3rem, 5.2vw, 3.9rem); line-height: 0.96; letter-spacing: -0.02em; text-transform: uppercase; text-wrap: balance; }
-.buy h1 .it { display: block; font-size: 1.04em; }
-.pill { justify-self: start; display: inline-flex; align-items: center; gap: 10px; border: 1px solid var(--accent); background: var(--accent-wash); padding: 6px 12px; font-size: 0.72rem; font-weight: 800; letter-spacing: 0.18em; text-transform: uppercase; }
-.pill::before { content: ""; width: 7px; height: 7px; background: var(--accent); transform: rotate(45deg); }
-.one { color: var(--muted); font-size: 1.1rem; max-width: 30em; }
-.one strong { color: var(--ink); }
-.price { padding-block: 16px; border-block: 1px solid var(--line); display: flex; justify-content: space-between; align-items: baseline; gap: 16px; }
-.price b { font-weight: 800; font-size: 1.5rem; letter-spacing: -0.01em; }
+.buy { display: grid; gap: 18px; }
+.status { justify-self: start; display: inline-flex; align-items: center; gap: 8px; font-size: 0.86rem; font-weight: 600; color: var(--blue); }
+.status::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: var(--blue); }
+.buy h1 { font-size: clamp(2.2rem, 3.7vw, 3.2rem); }
+.lede { color: var(--muted); font-size: 1.1rem; max-width: 30em; }
+.ticks { display: grid; gap: 9px; }
+.ticks li { display: flex; gap: 12px; align-items: baseline; }
+.ticks li::before { content: ""; flex: none; width: 0.9em; height: 0.48em; border-left: 2px solid var(--blue); border-bottom: 2px solid var(--blue); transform: translateY(-0.28em) rotate(-45deg); }
+.price { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; padding-block: 16px; border-block: 1px solid var(--line); }
+.price b { font-stretch: 112%; font-weight: 800; font-size: 1.4rem; }
 .price span { color: var(--muted); font-size: 0.95rem; text-align: right; }
-.cta-note { color: var(--dim); font-size: 0.9rem; }
-.trust { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); border: 1px solid var(--line); background: var(--bg2); }
-.trust li { padding: 14px 12px; border-left: 1px solid var(--line); font-size: 0.84rem; color: var(--muted); line-height: 1.35; }
-.trust li:first-child { border-left: 0; }
-.trust b { display: block; color: var(--ink); font-weight: 800; font-size: 0.78rem; letter-spacing: 0.12em; text-transform: uppercase; margin-bottom: 4px; }
-.quick div { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; padding-block: 11px; border-bottom: 1px solid var(--line); }
-.quick dt { color: var(--muted); }
-.quick dd { font-weight: 700; text-align: right; }
+.fine { color: var(--dim); font-size: 0.9rem; }
+.trust { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; padding-top: 4px; }
+.trust li { text-align: center; font-size: 0.8rem; color: var(--muted); line-height: 1.3; }
+.trust svg { display: block; margin: 0 auto 8px; width: 24px; height: 24px; stroke: var(--ink); fill: none; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+.trust b { display: block; color: var(--ink); font-weight: 700; font-size: 0.85rem; }
 
-.sec { padding-block: clamp(56px, 9vw, 116px); }
-.sec + .sec { border-top: 1px solid var(--line); }
-.sec h2 { margin-top: 20px; font-weight: 800; font-size: clamp(2.1rem, 6vw, 4.1rem); line-height: 0.98; letter-spacing: -0.02em; text-transform: uppercase; text-wrap: balance; }
-.sec h2 .it { font-size: 1.08em; white-space: nowrap; }
-.intro { margin-top: 20px; max-width: 34em; color: var(--muted); }
+.band { background: var(--night); color: #fff; }
+.band ul { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.band li { padding: clamp(22px, 3.2vw, 38px) 14px; text-align: center; border-left: 1px solid rgba(255, 255, 255, 0.16); }
+.band li:first-child { border-left: 0; }
+.band b { display: block; font-size: clamp(1.25rem, 2.5vw, 2.1rem); }
+.band span { display: block; margin-top: 9px; color: rgba(255, 255, 255, 0.66); }
 
-.trio { margin-top: clamp(30px, 5vw, 56px); display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(24px, 4vw, 56px); }
-.trio li { padding-top: 22px; border-top: 1px solid var(--ink); display: grid; gap: 8px; align-content: start; }
-.trio b { font-weight: 800; font-size: 1.25rem; text-transform: uppercase; letter-spacing: 0.01em; line-height: 1.1; }
-.trio span { color: var(--muted); }
+.sec { padding-block: clamp(56px, 8vw, 112px); }
+.tint { background: var(--soft); }
+.h2 { font-size: clamp(2rem, 4.5vw, 3.4rem); }
+.copy { margin-top: 22px; max-width: 32em; color: var(--muted); font-size: 1.12rem; }
+.split { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(28px, 6vw, 88px); align-items: center; }
+.shot { position: relative; aspect-ratio: 4 / 3; background: var(--stage); border-radius: 6px; overflow: hidden; }
+.shot img { width: 100%; height: 100%; object-fit: cover; }
+.shot figcaption { position: absolute; left: 14px; bottom: 14px; background: #fff; border: 1px solid var(--line); border-radius: 3px; padding: 5px 9px; }
 
-.detail .wrap { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(28px, 6vw, 90px); align-items: start; }
-.detail .say { font-family: var(--serif); font-style: italic; font-size: clamp(1.6rem, 3.6vw, 2.6rem); line-height: 1.2; }
-.detail .say span { color: var(--accent); }
-.checks li { padding-block: 18px; border-top: 1px solid var(--line); display: grid; gap: 4px; }
+.trio { margin-top: clamp(36px, 5vw, 64px); display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(20px, 3.5vw, 48px); }
+.trio li { padding-top: 18px; border-top: 1px solid var(--ink); }
+.trio b { display: block; font-stretch: 112%; font-weight: 800; font-size: 1.12rem; text-transform: uppercase; letter-spacing: 0.01em; }
+.trio span { display: block; margin-top: 6px; color: var(--muted); }
+
+.stat { display: flex; align-items: baseline; flex-wrap: wrap; gap: 6px 18px; padding-top: 18px; }
+.stat b { font-size: clamp(1.5rem, 2.8vw, 2.3rem); color: var(--blue); white-space: nowrap; }
+.stat span { color: var(--muted); }
+.checks { margin-top: 26px; }
+.checks li { padding-block: 15px; border-top: 1px solid var(--line); }
 .checks li:last-child { border-bottom: 1px solid var(--line); }
-.checks b { font-weight: 800; text-transform: uppercase; letter-spacing: 0.02em; }
+.checks b { display: block; font-weight: 700; }
 .checks span { color: var(--muted); }
 
-.uses { margin-top: clamp(30px, 5vw, 56px); display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); border: 1px solid var(--line); background: var(--bg2); }
-.uses li { padding: clamp(18px, 2.6vw, 30px); border-left: 1px solid var(--line); border-top: 1px solid var(--line); display: grid; gap: 8px; align-content: start; }
-.uses li:nth-child(3n+1) { border-left: 0; }
-.uses li:nth-child(-n+3) { border-top: 0; }
-.uses .k { font-size: 0.7rem; font-weight: 700; letter-spacing: 0.22em; text-transform: uppercase; color: var(--accent); }
-.uses b { font-weight: 800; font-size: 1.3rem; text-transform: uppercase; line-height: 1.05; }
-.uses span { color: var(--muted); font-size: 0.98rem; }
+.night { background: var(--night); color: #fff; }
+.night .copy { color: rgba(255, 255, 255, 0.7); }
+.duo { margin-top: clamp(32px, 5vw, 56px); display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(16px, 2.4vw, 28px); }
+.card { background: #1b1c1f; border-radius: 6px; overflow: hidden; }
+.card .shot { border-radius: 0; }
+.card .in { padding: clamp(18px, 2.4vw, 28px); }
+.card h3 { font-size: 1.45rem; }
+.moves { margin-top: 14px; }
+.moves li { display: grid; grid-template-columns: 9.5em minmax(0, 1fr); gap: 14px; padding-block: 11px; border-top: 1px solid rgba(255, 255, 255, 0.14); }
+.moves b { font-weight: 700; }
+.moves span { color: rgba(255, 255, 255, 0.68); font-size: 0.97rem; }
 
-.specs { margin-top: clamp(30px, 5vw, 56px); max-width: 44em; }
-.specs div { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; padding-block: 15px; border-bottom: 1px solid var(--line); }
+.steps { margin-top: clamp(32px, 5vw, 56px); display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(20px, 3.5vw, 48px); }
+.steps li { padding-top: 18px; border-top: 1px solid var(--ink); }
+.steps .n { color: var(--blue); }
+.steps b { display: block; margin-top: 10px; font-stretch: 112%; font-weight: 800; font-size: 1.3rem; text-transform: uppercase; }
+.steps span { display: block; margin-top: 6px; color: var(--muted); }
+
+.specs { margin-top: 26px; }
+.specs div { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; padding-block: 14px; border-bottom: 1px solid var(--line); }
 .specs dt { color: var(--muted); }
 .specs dd { font-weight: 700; text-align: right; }
 
-.steps { margin-top: clamp(30px, 5vw, 56px); display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); border: 1px solid var(--line); background: var(--bg2); }
-.steps li { padding: clamp(20px, 2.6vw, 32px); border-left: 1px solid var(--line); display: grid; gap: 10px; align-content: start; }
-.steps li:first-child { border-left: 0; }
-.steps .n { font-family: var(--serif); font-style: italic; font-size: 2.2rem; line-height: 1; color: var(--accent); }
-.steps b { font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em; }
-.steps span { color: var(--muted); font-size: 0.98rem; }
-.steps .now { color: var(--accent); font-size: 0.72rem; font-weight: 700; letter-spacing: 0.2em; text-transform: uppercase; }
+.track { margin-top: clamp(28px, 4vw, 48px); display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.track li { padding: 18px 22px 0 0; border-top: 3px solid var(--line); }
+.track li.on { border-top-color: var(--blue); }
+.track .n { color: var(--dim); }
+.track li.on .n { color: var(--blue); }
+.track b { display: block; margin-top: 8px; font-weight: 700; }
+.track span { display: block; margin-top: 4px; color: var(--muted); font-size: 0.97rem; }
 
-.maker .bio { margin-top: 24px; max-width: 36em; font-size: 1.15rem; color: var(--muted); }
-.maker .bio strong { color: var(--ink); }
-.maker .bio a { color: var(--ink); text-decoration-color: var(--accent); text-underline-offset: 4px; }
-
-.faq { margin-top: clamp(28px, 4vw, 48px); border-top: 1px solid var(--line); }
+.faqs { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: clamp(28px, 6vw, 88px); align-items: start; }
+.faq { border-top: 1px solid var(--line); }
 .faq details { border-bottom: 1px solid var(--line); }
-.faq summary { cursor: pointer; list-style: none; padding-block: 22px; font-weight: 700; font-size: 1.12rem; display: flex; justify-content: space-between; gap: 18px; }
+.faq summary { cursor: pointer; list-style: none; padding-block: 20px; font-weight: 700; font-size: 1.08rem; display: flex; justify-content: space-between; gap: 18px; }
 .faq summary::-webkit-details-marker { display: none; }
-.faq summary::after { content: "+"; color: var(--accent); font-weight: 500; font-size: 1.4rem; line-height: 1; }
-.faq details[open] summary::after { content: "−"; }
-.faq details p { padding-bottom: 24px; max-width: 40em; color: var(--muted); }
+.faq summary::after { content: "+"; font-weight: 400; font-size: 1.4rem; line-height: 1; color: var(--muted); }
+.faq details[open] summary::after { content: "\2212"; }
+.faq p { padding-bottom: 22px; max-width: 40em; color: var(--muted); }
 
-.book { background: var(--accent); color: var(--on-accent); }
-.book .wrap { padding-block: clamp(60px, 9vw, 120px); }
-.book h2 { font-weight: 800; font-size: clamp(2.6rem, 8.4vw, 6rem); line-height: 0.94; letter-spacing: -0.02em; text-transform: uppercase; }
-.book h2 .it { color: var(--on-accent); font-size: 1.06em; white-space: nowrap; }
-.book p { margin-top: 20px; max-width: 30em; font-size: 1.15rem; font-weight: 500; }
-.book .btn { margin-top: 30px; background: var(--on-accent); color: var(--ink); }
-.book .btn:hover { background: var(--on-accent-hover); }
+.maker { border-top: 1px solid var(--line); }
+.maker .wrap { padding-block: clamp(36px, 5vw, 60px); display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: clamp(20px, 6vw, 88px); }
+.maker h2 { font-size: 1.45rem; }
+.maker p { color: var(--muted); max-width: 38em; }
+.maker a { color: var(--ink); text-underline-offset: 4px; }
 
-.foot { padding-block: 34px 48px; color: var(--dim); font-size: 0.9rem; }
-.foot p { max-width: 58em; }
-.foot p + p { margin-top: 8px; }
+.close .wrap { padding-block: clamp(64px, 9vw, 128px); display: grid; gap: 26px; justify-items: start; }
+.close h2 { font-size: clamp(2.5rem, 7.6vw, 5.6rem); }
+.close p { max-width: 30em; color: rgba(255, 255, 255, 0.72); font-size: 1.12rem; }
 
-/* Plain store styling: sentence case, no decorative type, soft corners. */
-.it { font-family: inherit; font-style: normal; font-weight: inherit; color: inherit; letter-spacing: inherit; font-size: 1em !important; }
-.buy h1 .it { display: inline; }
-.buy h1, .sec h2, .book h2 { text-transform: none; letter-spacing: -0.025em; line-height: 1.05; }
-.buy h1 { font-size: clamp(2rem, 4.2vw, 3rem); }
-.sec h2 { font-size: clamp(1.7rem, 3.6vw, 2.5rem); margin-top: 10px; }
-.book h2 { font-size: clamp(2rem, 5vw, 3.2rem); }
-.book h2 .it { color: inherit; }
-.tag { letter-spacing: 0.02em; text-transform: none; font-size: 0.9rem; font-weight: 700; color: var(--muted); gap: 0; }
-.tag::before { display: none; }
-.btn { text-transform: none; letter-spacing: 0; font-size: 1rem; font-weight: 700; border-radius: 10px; padding: 0.9em 1.5em; }
-.btn-sm { font-size: 0.92rem; padding: 0.65em 1.1em; }
-.nav a { text-transform: none; letter-spacing: 0; font-size: 0.95rem; font-weight: 500; }
-.notice { text-transform: none; letter-spacing: 0; font-size: 0.9rem; font-weight: 600; }
-.mark { font-weight: 800; letter-spacing: 0.04em; font-size: 1.15rem; }
-.pill { border-radius: 999px; border-color: transparent; text-transform: none; letter-spacing: 0; font-size: 0.85rem; font-weight: 700; color: var(--accent); padding: 5px 12px; }
-.pill::before { display: none; }
-.stage, .trust, .uses, .steps { border-radius: 14px; overflow: hidden; }
-.thumbs button { border-radius: 10px; text-transform: none; letter-spacing: 0; font-size: 0.92rem; }
-.stage-cap { text-transform: none; letter-spacing: 0; font-size: 0.88rem; font-weight: 500; }
-.trust b { text-transform: none; letter-spacing: 0; font-size: 0.95rem; }
-.trio b, .checks b, .uses b, .steps b { text-transform: none; letter-spacing: -0.01em; }
-.trio li { border-top-color: var(--line); }
-.uses .k, .steps .now { text-transform: none; letter-spacing: 0; font-size: 0.85rem; }
-.steps .n { font-family: inherit; font-style: normal; font-weight: 800; font-size: 1.4rem; }
-.detail .say { font-family: inherit; font-style: normal; font-weight: 700; font-size: clamp(1.4rem, 2.8vw, 2rem); line-height: 1.25; letter-spacing: -0.02em; }
-.detail .say span { color: inherit; }
-.faq summary::after { color: var(--muted); }
+.foot { padding-block: 30px 104px; color: var(--dim); font-size: 0.9rem; }
+.foot .wrap { display: grid; gap: 8px; }
+.foot p { max-width: 62em; }
 
-/* Founder photos: one large shot and four lifts in a block, each named in its corner. */
-.shots { margin: clamp(30px, 5vw, 56px) 0 0; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) minmax(0, 2.17fr); gap: 12px; }
-.shot { position: relative; aspect-ratio: 3 / 4; border-radius: 14px; overflow: hidden; background: var(--bg2); }
-.shot img { display: block; width: 100%; height: 100%; object-fit: cover; filter: saturate(0.9) contrast(1.04); }
-.shot img.trim { transform: scale(1.08); transform-origin: 0 55%; }
-.shot span { position: absolute; left: 0; right: 0; bottom: 0; padding: 44px 14px 12px; color: #fff; font-weight: 700; font-size: 0.9rem; line-height: 1.2; background: linear-gradient(to top, rgba(8, 11, 16, 0.62), rgba(8, 11, 16, 0)); }
-.shot.lead span { padding: 64px 20px 18px; font-size: 1.05rem; }
-.shots .lead { grid-column: 3; grid-row: 1 / span 2; aspect-ratio: auto; }
-.shots .lead img { position: absolute; inset: 0; }
-.shots figcaption { grid-column: 1 / -1; margin-top: 6px; color: var(--dim); font-size: 0.88rem; }
-.shots figcaption a { color: var(--muted); text-underline-offset: 3px; }
-@media (max-width: 700px) {
-  .shots { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 10px; }
-  .shots .lead { grid-column: 1 / -1; grid-row: auto; aspect-ratio: 4 / 5; }
-}
+.dock { position: fixed; left: 0; right: 0; bottom: 0; z-index: 25; background: #fff; border-top: 1px solid var(--line); transform: translateY(105%); transition: transform 0.25s ease; }
+.dock.on { transform: none; }
+.dock .wrap { display: flex; align-items: center; gap: 14px; padding-block: 10px; }
+.dock i { flex: none; width: 58px; height: 44px; border-radius: 4px; border: 1px solid var(--line); background: var(--stage) center / cover no-repeat; }
+.dock div div { min-width: 0; }
+.dock b { display: block; font-weight: 700; line-height: 1.2; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.dock span { color: var(--muted); font-size: 0.86rem; }
+.dock .btn { margin-left: auto; }
 
-@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .dock { transition: none; } }
 @media (max-width: 900px) {
   .nav { display: none; }
-  .pdp .wrap, .detail .wrap, .trio { grid-template-columns: minmax(0, 1fr); }
-  .uses { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .uses li:nth-child(3n+1) { border-left: 1px solid var(--line); }
-  .uses li:nth-child(2n+1) { border-left: 0; }
-  .uses li:nth-child(-n+3) { border-top: 1px solid var(--line); }
-  .uses li:nth-child(-n+2) { border-top: 0; }
-  .steps { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .steps li:nth-child(odd) { border-left: 0; }
-  .steps li:nth-child(n+3) { border-top: 1px solid var(--line); }
+  .head .wrap { grid-template-columns: 1fr auto; }
+  .pdp .wrap, .split, .faqs, .maker .wrap, .trio, .steps, .duo { grid-template-columns: minmax(0, 1fr); }
+  .band ul { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .band li:nth-child(3) { border-left: 0; }
+  .band li:nth-child(n+3) { border-top: 1px solid rgba(255, 255, 255, 0.16); }
+  .track { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: 24px; }
 }
 @media (max-width: 560px) {
-  .uses, .steps, .trust { grid-template-columns: minmax(0, 1fr); }
-  .uses li, .steps li, .trust li { border-left: 0 !important; }
-  .uses li + li, .steps li + li, .trust li + li { border-top: 1px solid var(--line) !important; }
-  .mark { font-size: 0.92rem; letter-spacing: 0.16em; }
-  .head .btn { padding-inline: 1em; letter-spacing: 0.1em; }
-  .notice { font-size: 0.66rem; letter-spacing: 0.1em; }
+  .mark { font-size: 0.98rem; }
+  .head .btn { padding: 0.75em 0.85em; font-size: 0.68rem; letter-spacing: 0.03em; }
+  .dock i { display: none; }
+  .trust { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: 18px; }
+  .moves li { grid-template-columns: minmax(0, 1fr); gap: 2px; }
   .price { flex-direction: column; gap: 4px; }
   .price span { text-align: left; }
+  .hint { display: none; }
+  .dock span { display: none; }
 }
-@media (max-width: 400px) {
-  .mark { font-size: 0.82rem; letter-spacing: 0.12em; white-space: nowrap; }
-  .head .btn { font-size: 0.66rem; padding-inline: 0.9em; }
-}
+@media (max-width: 380px) { .head .btn { display: none; } }
 </style>
 </head>
 <body>
 
-<div class="notice"><div class="wrap">In sample testing now. Launching on Amazon US, spring 2027.</div></div>
+<div class="bar"><div class="wrap">In sample testing now. Launching on Amazon US, spring 2027.</div></div>
 
 <header class="head">
   <div class="wrap">
-    <a class="mark" href="#top">Marxen Fitness</a>
     <nav class="nav" aria-label="Sections">
-      <a href="#maker">About</a>
-      <a href="#why">Why</a>
+      <a href="#build">Build</a>
       <a href="#uses">Uses</a>
       <a href="#specs">Specs</a>
       <a href="#questions">FAQ</a>
     </nav>
+    <a class="mark" href="#top">Marxen Fitness</a>
     <a class="btn btn-sm" href="https://www.instagram.com/jamesmarxen/" target="_blank" rel="noopener">Follow the launch</a>
   </div>
 </header>
@@ -253,83 +212,63 @@ button { font: inherit; color: inherit; }
   <section class="pdp">
     <div class="wrap">
       <div class="gallery">
-        <div class="stage">
-          <svg id="view-pullup" viewBox="0 0 420 250" role="img" aria-label="Drawing of two handles hanging from a pull-up bar, grips pointing toward you.">
-            <rect x="20" y="52" width="380" height="22" rx="11" fill="#1E2A40"/>
-            <text x="400" y="116" text-anchor="end" fill="#9AA4B7" font-family="Manrope, Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="2">PULL-UP BAR</text>
-            <g fill="none" stroke="#4F8DFF" stroke-width="9" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M118 96 V58 a17 17 0 0 1 34 0 V150"/>
-              <path d="M268 150 V58 a17 17 0 0 1 34 0 V96"/>
-            </g>
-            <circle cx="152" cy="170" r="21" fill="#0E1524" stroke="#F3F1EA" stroke-width="5"/>
-            <circle cx="268" cy="170" r="21" fill="#0E1524" stroke="#F3F1EA" stroke-width="5"/>
-            <text x="210" y="228" text-anchor="middle" fill="#9AA4B7" font-family="Manrope, Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="2">GRIPS, SEEN END ON</text>
-          </svg>
-          <svg id="view-barbell" viewBox="0 0 420 250" role="img" aria-label="Drawing of two handles sitting on a loaded barbell, grips just above the bar." hidden>
-            <rect x="30" y="150" width="360" height="14" rx="7" fill="#1E2A40"/>
-            <rect x="44" y="96" width="20" height="122" rx="6" fill="#1E2A40"/>
-            <rect x="70" y="112" width="14" height="90" rx="5" fill="#1E2A40"/>
-            <rect x="356" y="96" width="20" height="122" rx="6" fill="#1E2A40"/>
-            <rect x="336" y="112" width="14" height="90" rx="5" fill="#1E2A40"/>
-            <g fill="none" stroke="#4F8DFF" stroke-width="9" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M150 122 V160 a14 14 0 0 0 28 0 V140"/>
-              <path d="M242 140 V160 a14 14 0 0 0 28 0 V122"/>
-            </g>
-            <circle cx="150" cy="104" r="19" fill="#0E1524" stroke="#F3F1EA" stroke-width="5"/>
-            <circle cx="270" cy="104" r="19" fill="#0E1524" stroke="#F3F1EA" stroke-width="5"/>
-            <text x="210" y="60" text-anchor="middle" fill="#9AA4B7" font-family="Manrope, Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="2">GRIPS SIT ABOVE THE BAR</text>
-            <text x="210" y="240" text-anchor="middle" fill="#9AA4B7" font-family="Manrope, Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="2">LOADED BARBELL</text>
-          </svg>
-          <p class="stage-cap"><span id="stage-label">On a pull-up bar</span><span>Drawing</span></p>
+        <div class="stage" id="stage">
+          <canvas id="cv" role="img" aria-label="3D concept model of a pair of neutral grip handles. Drag to rotate."></canvas>
+          <span class="chip lab">Concept model</span>
+          <span class="hint" id="hint">Drag to rotate</span>
         </div>
-        <div class="thumbs" role="group" aria-label="Choose a view">
-          <button type="button" id="thumb-pullup" aria-pressed="true" data-view="view-pullup" data-label="On a pull-up bar">Pull-up bar</button>
-          <button type="button" id="thumb-barbell" aria-pressed="false" data-view="view-barbell" data-label="On a barbell">Barbell</button>
+        <div class="thumbs" id="thumbs" role="group" aria-label="Choose a view">
+          <button type="button" data-view="pair" aria-pressed="true" aria-label="The pair"></button>
+          <button type="button" data-view="pullup" aria-pressed="false" aria-label="On a pull-up bar"></button>
+          <button type="button" data-view="barbell" aria-pressed="false" aria-label="On a barbell"></button>
+          <button type="button" data-view="saddle" aria-pressed="false" aria-label="Hook close up"></button>
+          <button type="button" data-view="grip" aria-pressed="false" aria-label="Grip close up"></button>
         </div>
-        <p class="draw-note">Drawings of the idea, not the final product. Photos go up once a sample passes testing.</p>
+        <p class="note">A 3D concept model, not the final product. Photos go up once a sample passes testing.</p>
       </div>
 
-      <div class="buy">
-        <p class="tag">Marxen Fitness</p>
-        <h1>Neutral Grip <span class="it">Handles</span></h1>
-        <span class="pill">In sample testing</span>
-        <p class="one">A pair of handles that go on a pull-up bar or barbell so you can pull with your palms facing each other. <strong>Pull-ups, rows and deadlifts on the bar you already use.</strong></p>
-        <div class="price"><b>Price at launch</b><span>Sold as a pair on Amazon US</span></div>
-        <a class="btn btn-wide" href="https://www.instagram.com/jamesmarxen/" target="_blank" rel="noopener">Follow the launch</a>
-        <p class="cta-note">Not on sale yet. Launch news goes up on Instagram at @jamesmarxen.</p>
-        <ul class="trust">
-          <li><b>One pair</b>Two separate handles in every box.</li>
-          <li><b>Amazon US</b>Shipped from Amazon's warehouses.</li>
-          <li><b>Tested load</b>Rating published from a test report.</li>
+      <div class="buy" id="buy">
+        <span class="status">In sample testing</span>
+        <h1 class="disp">Neutral Grip Handles</h1>
+        <p class="lede">Hook-on handles that put a palms-facing grip on the pull-up bar or barbell you already use.</p>
+        <ul class="ticks">
+          <li>Set the pair as close or as wide as you like</li>
+          <li>Works on pull-up bars and barbells</li>
+          <li>Made to stay put on the bar, rep after rep</li>
         </ul>
-        <dl class="quick">
-          <div><dt>Grip position</dt><dd>Neutral, palms facing</dd></div>
-          <div><dt>Goes on</dt><dd>Pull-up bars and barbells</dd></div>
-          <div><dt>Width</dt><dd>You set it</dd></div>
-        </dl>
+        <div class="price"><b>Price at launch</b><span>Sold as a pair on Amazon US</span></div>
+        <a class="btn btn-big" href="https://www.instagram.com/jamesmarxen/" target="_blank" rel="noopener">Follow the launch</a>
+        <p class="fine">Not on sale yet. Launch news goes up on Instagram at @jamesmarxen.</p>
+        <ul class="trust">
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 8l9-5 9 5v8l-9 5-9-5z"/><path d="M3 8l9 5 9-5M12 13v8"/></svg><b>One pair</b>in every box</li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 7h11v9H2zM13 10h4l4 3v3h-8"/><circle cx="7" cy="17.5" r="1.8"/><circle cx="17" cy="17.5" r="1.8"/></svg><b>Amazon US</b>ships from Amazon</li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v6c0 4.5-3.2 7.8-8 9-4.8-1.2-8-4.5-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg><b>Load tested</b>before it ships</li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="1.5"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg><b>Spring 2027</b>target launch</li>
+        </ul>
       </div>
     </div>
   </section>
 
-  <section class="sec maker" id="maker">
+  <section class="band" aria-label="At a glance">
     <div class="wrap">
-      <h2>Built by Lance Marxen</h2>
-      <p class="bio">Lance trains with neutral grip handles for his own pull-ups and deadlifts, and is building the pair he'd want to use: <strong>one that stays put on the bar and holds up under heavy sets.</strong> He also trains clients in person in Miami-Dade. <a href="https://calendar.app.google/BWYzT6n4knN2wDiR7" target="_blank" rel="noopener">Book a free intro session</a>.</p>
-      <figure class="shots">
-        <div class="shot lead"><img src="lance-clean-setup.jpg" width="684" height="855" alt="Lance Marxen gripping a loaded barbell at the start of a clean." loading="lazy" decoding="async"><span>Clean</span></div>
-        <div class="shot"><img src="lance-snatch.jpg" width="720" height="960" alt="Lance catching a snatch in a deep squat with the bar overhead." loading="lazy" decoding="async"><span>Snatch</span></div>
-        <div class="shot"><img src="lance-clean-and-jerk.jpg" width="680" height="907" alt="Lance in a split stance with the bar locked out overhead." loading="lazy" decoding="async"><span>Clean and jerk</span></div>
-        <div class="shot"><img class="trim" src="lance-deadlift.jpg" width="676" height="901" alt="Lance standing tall at the top of a deadlift, hands at his sides." loading="lazy" decoding="async"><span>Deadlift</span></div>
-        <div class="shot"><img src="lance-pull-up.jpg" width="720" height="960" alt="Lance at the top of a pull-up on a gym rack." loading="lazy" decoding="async"><span>Pull-up</span></div>
-        <figcaption>Stills from Lance's training videos on <a href="https://www.instagram.com/jamesmarxen/" target="_blank" rel="noopener">Instagram</a>, so the handles aren't in these shots.</figcaption>
-      </figure>
+      <ul>
+        <li><b class="disp">Neutral</b><span class="lab">Palms face each other</span></li>
+        <li><b class="disp">One pair</b><span class="lab">In the box</span></li>
+        <li><b class="disp">Any width</b><span class="lab">You set the spacing</span></li>
+        <li><b class="disp">Two bars</b><span class="lab">Pull-up bar and barbell</span></li>
+      </ul>
     </div>
   </section>
 
-  <section class="sec" id="why">
+  <section class="sec tint" id="why">
     <div class="wrap">
-      <p class="tag">Why a pair of handles</p>
-      <h2>Small kit, <span class="it">big change</span></h2>
+      <div class="split">
+        <div>
+          <h2 class="disp h2">Palms in. Elbows close.</h2>
+          <p class="copy">Hook the pair over a straight bar and pull with your palms facing each other. Your elbows track close to your body, and many lifters find that easier on shoulders, wrists and elbows.</p>
+        </div>
+        <figure class="shot"><img id="s-pullup" alt="3D concept model of two handles hanging on a pull-up bar." hidden><figcaption class="lab">Concept model</figcaption></figure>
+      </div>
       <ul class="trio">
         <li><b>Palms facing in</b><span>The neutral grip, on a bar that was only ever built for two grips.</span></li>
         <li><b>Your width</b><span>The two handles are separate, so you set them as close or as wide as your shoulders like.</span></li>
@@ -338,67 +277,104 @@ button { font: inherit; color: inherit; }
     </div>
   </section>
 
-  <section class="sec detail" id="build">
-    <div class="wrap">
+  <section class="sec" id="build">
+    <div class="wrap split">
       <div>
-        <p class="tag">The build</p>
-        <p class="say" style="margin-top:20px">A handle is only useful if it <span>stays where you put it.</span> That is the standard every sample has to meet before it carries the Marxen name.</p>
+        <figure class="shot"><img id="s-saddle" alt="3D concept model of the hook sitting on a bar." hidden><figcaption class="lab">Concept model</figcaption></figure>
+        <p class="stat"><b class="disp">Anti-slip</b><span class="lab">The first thing every sample is tested for</span></p>
       </div>
-      <ul class="checks">
-        <li><b>Stays put on the bar</b><span>No sliding or twisting mid-rep. It matters most on pull-ups and still helps on deadlifts.</span></li>
-        <li><b>Fits real bars</b><span>Tested on standard pull-up bars and Olympic barbells.</span></li>
-        <li><b>Load tested</b><span>The rating on the listing comes from a test report, and we'll publish it.</span></li>
-        <li><b>No flex, no creak</b><span>Every sample gets heavy sets of pull-ups and deadlifts before it's approved.</span></li>
-      </ul>
+      <div>
+        <h2 class="disp h2">Built to stay put.</h2>
+        <p class="copy">A handle is only useful if it stays where you put it. That is the standard every sample has to meet before it carries the Marxen name.</p>
+        <ul class="checks">
+          <li><b>Stays put on the bar</b><span>No sliding or twisting mid-rep. It matters most on pull-ups and still helps on deadlifts.</span></li>
+          <li><b>Fits real bars</b><span>Tested on standard pull-up bars and Olympic barbells.</span></li>
+          <li><b>Load tested</b><span>The rating on the listing comes from a test report, and we'll publish it.</span></li>
+          <li><b>No flex, no creak</b><span>Every sample gets heavy sets of pull-ups and deadlifts before it's approved.</span></li>
+        </ul>
+      </div>
     </div>
   </section>
 
-  <section class="sec" id="uses">
+  <section class="sec night" id="uses">
     <div class="wrap">
-      <p class="tag">Uses</p>
-      <h2>More than <span class="it">a pull-up</span></h2>
-      <p class="intro">One pair moves between a pull-up bar and a barbell. Here is what it covers.</p>
-      <ul class="uses">
-        <li><span class="k">Pull-up bar</span><b>Pull-ups</b><span>Elbows track close to your body. Many lifters find it easier on shoulders, wrists and elbows.</span></li>
-        <li><span class="k">Pull-up bar</span><b>Hangs</b><span>Dead hangs and scapular pulls with a relaxed, palms-in grip.</span></li>
-        <li><span class="k">Bar in a rack</span><b>Inverted rows</b><span>Set a barbell at hip height and row your body up to it.</span></li>
-        <li><span class="k">Barbell</span><b>Bent-over rows</b><span>A neutral grip row without a specialty bar.</span></li>
-        <li><span class="k">Barbell</span><b>Deadlifts</b><span>The grips sit a little above the bar with your hands facing each other, closer to a trap bar feel.</span></li>
-        <li><span class="k">Barbell</span><b>Shrugs</b><span>Arms hang naturally at your sides instead of in front of you.</span></li>
-      </ul>
+      <h2 class="disp h2">One pair. Two bars.</h2>
+      <p class="copy">The same pair moves between a pull-up bar and a barbell. Here is what it covers.</p>
+      <div class="duo">
+        <article class="card">
+          <figure class="shot"><img id="s-usebar" alt="3D concept model of a handle on a pull-up bar, seen from the side." hidden></figure>
+          <div class="in">
+            <h3 class="disp">On a pull-up bar</h3>
+            <ul class="moves">
+              <li><b>Pull-ups</b><span>Elbows track close to your body.</span></li>
+              <li><b>Hangs</b><span>Dead hangs and scapular pulls with a relaxed, palms-in grip.</span></li>
+              <li><b>Leg raises</b><span>Core work from a palms-in hang.</span></li>
+            </ul>
+          </div>
+        </article>
+        <article class="card">
+          <figure class="shot"><img id="s-usebb" alt="3D concept model of two handles on a loaded barbell, grips above the bar." hidden></figure>
+          <div class="in">
+            <h3 class="disp">On a barbell</h3>
+            <ul class="moves">
+              <li><b>Inverted rows</b><span>Set the bar at hip height in a rack and row your body up to it.</span></li>
+              <li><b>Bent-over rows</b><span>A neutral grip row without a specialty bar.</span></li>
+              <li><b>Deadlifts</b><span>The grips sit a little above the bar, closer to a trap bar feel.</span></li>
+              <li><b>Shrugs</b><span>Arms hang at your sides instead of in front of you.</span></li>
+            </ul>
+          </div>
+        </article>
+      </div>
     </div>
   </section>
 
-  <section class="sec" id="specs">
+  <section class="sec" id="how">
     <div class="wrap">
-      <h2>Specifications</h2>
-      <p class="intro">Every figure below gets filled in from the production design and its test report. Nothing is listed until it has been measured.</p>
-      <dl class="specs">
-        <div><dt>Grip position</dt><dd>Neutral, palms facing</dd></div>
-        <div><dt>In the box</dt><dd>One pair</dd></div>
-        <div><dt>Handle diameter</dt><dd>Published at launch</dd></div>
-        <div><dt>Bar sizes it fits</dt><dd>Published at launch</dd></div>
-        <div><dt>Tested load</dt><dd>Published at launch</dd></div>
-        <div><dt>Material</dt><dd>Published at launch</dd></div>
-      </dl>
+      <h2 class="disp h2">On the bar in seconds.</h2>
+      <ol class="steps">
+        <li><span class="n lab">Step 1</span><b>Hook on</b><span>Drop each handle over the bar.</span></li>
+        <li><span class="n lab">Step 2</span><b>Pick your width</b><span>Slide them as close or as wide as your shoulders like.</span></li>
+        <li><span class="n lab">Step 3</span><b>Pull</b><span>Palms facing in, on the bar you already use.</span></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="sec tint" id="specs">
+    <div class="wrap split">
+      <figure class="shot"><img id="s-grip" alt="3D concept model of the grip, close up." hidden><figcaption class="lab">Concept model</figcaption></figure>
+      <div>
+        <h2 class="disp h2">Specs</h2>
+        <p class="copy">Every figure gets filled in from the production design and its test report. Nothing is listed until it has been measured.</p>
+        <dl class="specs">
+          <div><dt>Grip position</dt><dd>Neutral, palms facing</dd></div>
+          <div><dt>In the box</dt><dd>One pair</dd></div>
+          <div><dt>Handle diameter</dt><dd>Published at launch</dd></div>
+          <div><dt>Bar sizes it fits</dt><dd>Published at launch</dd></div>
+          <div><dt>Tested load</dt><dd>Published at launch</dd></div>
+          <div><dt>Material</dt><dd>Published at launch</dd></div>
+        </dl>
+      </div>
     </div>
   </section>
 
   <section class="sec" id="launch">
     <div class="wrap">
-      <h2>Where it stands</h2>
-      <ol class="steps">
-        <li><span class="n">1</span><b>Factory samples</b><span>Samples requested from several manufacturers.</span><span class="now">Now</span></li>
-        <li><span class="n">2</span><b>Testing</b><span>Each sample goes through pull-ups and deadlifts. One design gets picked.</span></li>
-        <li><span class="n">3</span><b>First production run</b><span>A first batch is made and shipped to Amazon's warehouses.</span></li>
-        <li><span class="n">4</span><b>On sale</b><span>Available on Amazon in the US, targeted for spring 2027.</span></li>
+      <h2 class="disp h2">Where it stands</h2>
+      <ol class="track">
+        <li class="on"><span class="n lab">Now</span><b>Factory samples</b><span>Samples requested from several manufacturers.</span></li>
+        <li><span class="n lab">Next</span><b>Testing</b><span>Each sample goes through pull-ups and deadlifts. One design gets picked.</span></li>
+        <li><span class="n lab">Then</span><b>First production run</b><span>A first batch is made and shipped to Amazon's warehouses.</span></li>
+        <li><span class="n lab">Spring 2027</span><b>On sale</b><span>Available on Amazon in the US. The date may move with testing.</span></li>
       </ol>
     </div>
   </section>
 
-  <section class="sec" id="questions">
-    <div class="wrap">
-      <h2>Questions</h2>
+  <section class="sec tint" id="questions">
+    <div class="wrap faqs">
+      <div>
+        <h2 class="disp h2">Questions</h2>
+        <p class="copy">Something else? Message @jamesmarxen on Instagram.</p>
+      </div>
       <div class="faq">
         <details>
           <summary>When can I buy them?</summary>
@@ -421,6 +397,10 @@ button { font: inherit; color: inherit; }
           <p>The price is set once the production design and its costs are final. It will be announced at launch.</p>
         </details>
         <details>
+          <summary>Will the final product look like the 3D model?</summary>
+          <p>Not exactly. The model shows the idea: a hook for the bar and a grip that sits square to it. The final shape is set after sample testing, and real photos replace the model then.</p>
+        </details>
+        <details>
           <summary>Are these medical devices?</summary>
           <p>No. They are training equipment. Many lifters find a neutral grip more comfortable, but nothing here is medical advice. If you have an injury, check with your doctor or physical therapist before training.</p>
         </details>
@@ -428,11 +408,18 @@ button { font: inherit; color: inherit; }
     </div>
   </section>
 
-  <section class="book" id="follow">
+  <section class="maker" id="maker">
     <div class="wrap">
-      <h2>Be first on the bar</h2>
+      <h2 class="disp">Who is behind it</h2>
+      <p>Marxen Fitness is built by Lance Marxen in Miami. He trains with neutral grip handles for his own pull-ups and deadlifts, and is building the pair he'd want to use. He also trains clients in person in Miami-Dade. <a href="https://calendar.app.google/BWYzT6n4knN2wDiR7" target="_blank" rel="noopener">Book a free intro session</a>.</p>
+    </div>
+  </section>
+
+  <section class="close night" id="follow">
+    <div class="wrap">
+      <h2 class="disp">Be first on the bar.</h2>
       <p>Launch news, sample testing and neutral grip training clips go up on Instagram at @jamesmarxen.</p>
-      <a class="btn" href="https://www.instagram.com/jamesmarxen/" target="_blank" rel="noopener">Follow the launch</a>
+      <a class="btn btn-inv" href="https://www.instagram.com/jamesmarxen/" target="_blank" rel="noopener">Follow the launch</a>
     </div>
   </section>
 </main>
@@ -440,24 +427,217 @@ button { font: inherit; color: inherit; }
 <footer class="foot">
   <div class="wrap">
     <p>&copy; 2026 Marxen Fitness. Miami, Florida.</p>
-    <p>The handles are in development. Design, timing and details may change before launch. Marxen Fitness sells training equipment and does not give medical advice.</p>
+    <p>The handles are in development. Design, timing and details may change before launch. Product images on this page are 3D concept models. Marxen Fitness sells training equipment and does not give medical advice.</p>
   </div>
 </footer>
 
+<div class="dock" id="dock" aria-hidden="true">
+  <div class="wrap">
+    <i id="dockimg"></i>
+    <div><b>Neutral Grip Handles</b><span>In sample testing. Launching spring 2027.</span></div>
+    <a class="btn btn-sm" href="https://www.instagram.com/jamesmarxen/" target="_blank" rel="noopener" tabindex="-1">Follow the launch</a>
+  </div>
+</div>
+
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.min.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"}}</script>
+<script type="module">
+// 3D concept model of the handles, drawn in the browser. Units are centimetres.
+import * as THREE from 'three';
+import { toCreasedNormals } from 'three/addons/utils/BufferGeometryUtils.js';
+
+const BLUE = 0x1f4fd8, D2R = Math.PI / 180;
+
+function knurl() {
+  const n = 256, c = document.createElement('canvas'); c.width = c.height = n;
+  const g = c.getContext('2d'), im = g.createImageData(n, n), h = new Float32Array(n * n), k = 8;
+  for (let y = 0; y < n; y++) for (let x = 0; x < n; x++) {
+    const a = ((x + y) * k / n) % 1, b = ((x - y + n) * k / n) % 1;
+    h[y * n + x] = Math.min(Math.abs(a - 0.5), Math.abs(b - 0.5)) * 2;
+  }
+  for (let y = 0; y < n; y++) for (let x = 0; x < n; x++) {
+    const dx = h[y * n + (x + 1) % n] - h[y * n + (x + n - 1) % n], dy = h[((y + 1) % n) * n + x] - h[((y + n - 1) % n) * n + x];
+    const v = new THREE.Vector3(-dx * 5, -dy * 5, 1).normalize();
+    im.data.set([(v.x * 0.5 + 0.5) * 255, (v.y * 0.5 + 0.5) * 255, (v.z * 0.5 + 0.5) * 255, 255], (y * n + x) * 4);
+  }
+  g.putImageData(im, 0, 0);
+  const t = new THREE.CanvasTexture(c); t.wrapS = t.wrapT = THREE.RepeatWrapping; t.repeat.set(5, 3); t.anisotropy = 8; return t;
+}
+
+function wordmark() {
+  const c = document.createElement('canvas'); c.width = 512; c.height = 96; const g = c.getContext('2d');
+  g.fillStyle = '#c9ccd0'; g.font = '900 62px "Arial Black", Arial, sans-serif'; g.textAlign = 'center'; g.textBaseline = 'middle';
+  try { g.letterSpacing = '10px'; } catch (e) {}
+  g.fillText('MARXEN', 256, 52);
+  const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 8; return t;
+}
+
+// Soft studio lighting: bright ceiling, dark band at the horizon so metal reads as metal, light floor.
+function studio() {
+  const c = document.createElement('canvas'); c.width = 1024; c.height = 512; const g = c.getContext('2d'), gr = g.createLinearGradient(0, 0, 0, 512);
+  gr.addColorStop(0, '#ffffff'); gr.addColorStop(0.36, '#eceded'); gr.addColorStop(0.47, '#5d6064'); gr.addColorStop(0.56, '#4a4c50'); gr.addColorStop(0.66, '#c9cacb'); gr.addColorStop(1, '#dededb');
+  g.fillStyle = gr; g.fillRect(0, 0, 1024, 512); g.fillStyle = '#ffffff'; g.fillRect(90, 40, 260, 150); g.fillRect(610, 30, 200, 160);
+  const t = new THREE.CanvasTexture(c); t.mapping = THREE.EquirectangularReflectionMapping; t.colorSpace = THREE.SRGBColorSpace; return t;
+}
+
+let M = null;
+function mats() {
+  if (M) return M;
+  M = {
+    frame: new THREE.MeshPhysicalMaterial({ color: 0x1d1e21, roughness: 0.46, clearcoat: 0.35, clearcoatRoughness: 0.5, envMapIntensity: 1.25 }),
+    pad: new THREE.MeshStandardMaterial({ color: BLUE, roughness: 0.8 }),
+    grip: new THREE.MeshStandardMaterial({ color: 0x1a1b1d, roughness: 0.62, metalness: 0.25, normalMap: knurl(), normalScale: new THREE.Vector2(1.1, 1.1) }),
+    steel: new THREE.MeshStandardMaterial({ color: 0xdfe2e6, metalness: 1, roughness: 0.2, envMapIntensity: 1.1 }),
+    rubber: new THREE.MeshStandardMaterial({ color: 0x222326, roughness: 0.88 }),
+    mark: new THREE.MeshStandardMaterial({ map: wordmark(), transparent: true, roughness: 0.6, polygonOffset: true, polygonOffsetFactor: -2 })
+  };
+  return M;
+}
+
+// Side profile of the frame: lip, saddle arc over the bar, top arm, spine, bottom corner into the grip.
+function framePts() {
+  const R = 2.45, p = [], arc = (cx, cy, r, a0, a1, n) => { for (let i = 0; i <= n; i++) { const a = (a0 + (a1 - a0) * i / n) * D2R; p.push([cx + r * Math.cos(a), cy + r * Math.sin(a)]); } };
+  arc(0, 0, R, -42, 90, 56); p.push([-5.2, R]); arc(-5.2, R - 1.9, 1.9, 90, 180, 28); p.push([-7.1, -6.3]); arc(-5.2, -6.3, 1.9, 180, 270, 28);
+  return p;
+}
+function band(pts, t) {
+  const L = [], Rr = [], n = pts.length;
+  for (let i = 0; i < n; i++) {
+    const a = pts[Math.max(0, i - 1)], b = pts[Math.min(n - 1, i + 1)], dx = b[0] - a[0], dy = b[1] - a[1], l = Math.hypot(dx, dy) || 1, nx = -dy / l, ny = dx / l;
+    L.push([pts[i][0] + nx * t / 2, pts[i][1] + ny * t / 2]); Rr.push([pts[i][0] - nx * t / 2, pts[i][1] - ny * t / 2]);
+  }
+  const s = new THREE.Shape(), a0 = Math.atan2(pts[1][1] - pts[0][1], pts[1][0] - pts[0][0]);
+  s.moveTo(L[0][0], L[0][1]); L.slice(1).forEach(q => s.lineTo(q[0], q[1])); Rr.reverse().forEach(q => s.lineTo(q[0], q[1]));
+  s.absarc(pts[0][0], pts[0][1], t / 2, a0 - Math.PI / 2, a0 + Math.PI / 2, true);
+  return s;
+}
+function padShape() {
+  const s = new THREE.Shape(), ro = 1.875, ri = 1.5;
+  s.absarc(0, 0, ro, -42 * D2R, 90 * D2R, false); s.lineTo(-2.0, ro); s.quadraticCurveTo(-2.5, ro, -2.5, ro - 0.5); s.lineTo(-2.5, 0.1); s.quadraticCurveTo(-2.5, -0.35, -2.05, -0.35);
+  s.lineTo(-ri * Math.cos(13 * D2R), -ri * Math.sin(13 * D2R)); s.absarc(0, 0, ri, 193 * D2R, -42 * D2R, true); s.closePath();
+  return s;
+}
+
+let BASE = null;
+function makeHandle() {
+  if (BASE) return BASE.clone();
+  const m = mats(), g = new THREE.Group(), W = 4.4;
+  const ex = (shape, w, b) => { const e = new THREE.ExtrudeGeometry(shape, { depth: w - 2 * b, bevelEnabled: true, bevelThickness: b, bevelSize: b, bevelSegments: 5, curveSegments: 40 }); e.translate(0, 0, -(w - 2 * b) / 2); return toCreasedNormals(e, 0.7); };
+  g.add(new THREE.Mesh(ex(band(framePts(), 1.15 - 0.36), W, 0.18), m.frame), new THREE.Mesh(ex(padShape(), W - 0.1, 0.06), m.pad));
+  const cyl = (r, len, mat, x) => { const c = new THREE.Mesh(new THREE.CylinderGeometry(r, r, len, 64, 1), mat); c.rotation.z = Math.PI / 2; c.position.set(x + len / 2, -8.2, 0); g.add(c); };
+  cyl(1.6, 11.2, m.grip, -4.9); cyl(1.86, 1.5, m.frame, -5.6); cyl(1.74, 0.34, m.pad, 6.3); cyl(1.66, 0.5, m.frame, 6.64);
+  g.traverse(o => { if (o.isMesh) { o.castShadow = true; o.receiveShadow = true; } });
+  [1, -1].forEach(sd => { const d = new THREE.Mesh(new THREE.PlaneGeometry(3.3, 0.62), m.mark); d.position.set(-3.1, 2.45, sd * (W / 2 + 0.004)); if (sd < 0) d.rotation.y = Math.PI; g.add(d); });
+  BASE = g; return g.clone();
+}
+
+function rod(len, r, mat) { const b = new THREE.Mesh(new THREE.CylinderGeometry(r, r, len, 64), mat || mats().steel); b.rotation.z = Math.PI / 2; b.castShadow = b.receiveShadow = true; return b; }
+
+// Each scene: what is in it, what the camera frames, and where the camera sits.
+const SCENES = {
+  pair() {
+    const g = new THREE.Group(), a = makeHandle(), b = makeHandle();
+    a.rotation.set(-Math.PI / 2, 0, 0.25); a.position.set(-5, 2.2, 4);
+    b.rotation.set(0, -0.62, Math.PI / 2); b.position.set(9, 7.68, -5);
+    g.add(a, b); return { group: g, dir: [0.2, 0.5, 1], zoom: 0.6, ground: 0 };
+  },
+  pullup() {
+    const g = new THREE.Group(), f = new THREE.Group(); g.add(rod(140, 1.45), f);
+    [-13, 13].forEach(x => { const h = makeHandle(); h.rotation.y = -Math.PI / 2; h.position.x = x; f.add(h); });
+    return { group: g, focus: f, dir: [-0.7, -0.05, 1], zoom: 0.6, off: [0, 1, 0], ground: null };
+  },
+  barbell() {
+    const g = new THREE.Group(), f = new THREE.Group(), m = mats(); g.add(rod(150, 1.45), f);
+    [-1, 1].forEach(s => {
+      const sl = rod(34, 2.5); sl.position.x = s * 58; g.add(sl);
+      for (let i = 0; i < 2; i++) { const p = rod(5.6, 22.5, m.rubber), hub = rod(5.8, 6); p.position.x = hub.position.x = s * (47 + i * 6.2); g.add(p, hub); }
+      const col = rod(3, 3.6); col.position.x = s * 41.5; g.add(col);
+      const h = makeHandle(); h.rotation.set(Math.PI, Math.PI / 2, 0); h.position.x = s * 15; f.add(h);
+    });
+    g.position.y = 22.5; return { group: g, focus: f, dir: [-0.42, 0.4, 1], zoom: 1.05, off: [0, -3, 0], ground: 0 };
+  },
+  saddle() {
+    const g = new THREE.Group(), h = makeHandle(); h.rotation.y = -Math.PI / 2; g.add(rod(90, 1.45), h);
+    return { group: g, focus: h, dir: [-0.9, 0.35, 0.75], zoom: 0.62, off: [0, 2.5, 0], ground: null };
+  },
+  grip() {
+    const g = new THREE.Group(), h = makeHandle(); h.rotation.x = -Math.PI / 2; h.position.y = 2.2; g.add(h);
+    return { group: g, dir: [0.8, 0.55, 0.9], zoom: 0.6, off: [1.5, 0, 4], ground: 0 };
+  }
+};
+
+function makeStage(canvas, w, h, pr) {
+  const r = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: true, preserveDrawingBuffer: true });
+  r.setPixelRatio(pr); r.setSize(w, h, false); r.toneMapping = THREE.ACESFilmicToneMapping; r.toneMappingExposure = 1.05;
+  r.shadowMap.enabled = true; r.shadowMap.type = THREE.VSMShadowMap;
+  const scene = new THREE.Scene(), cam = new THREE.PerspectiveCamera(24, w / h, 1, 1200), sph = new THREE.Spherical(), look = new THREE.Vector3();
+  scene.environment = new THREE.PMREMGenerator(r).fromEquirectangular(studio()).texture;
+  const key = new THREE.DirectionalLight(0xffffff, 1.9); key.castShadow = true; key.shadow.mapSize.set(2048, 2048); key.shadow.radius = 10; key.shadow.blurSamples = 25; key.shadow.bias = -0.0004;
+  const rim = new THREE.DirectionalLight(0xffffff, 1.1); rim.position.set(40, 30, -60);
+  const floor = new THREE.Mesh(new THREE.PlaneGeometry(2400, 2400), new THREE.ShadowMaterial({ opacity: 0.24 })); floor.rotation.x = -Math.PI / 2; floor.receiveShadow = true;
+  scene.add(key, key.target, rim, floor);
+  let cur = null, base = 1, lim = [0.3, 1.45];
+  const place = () => { sph.radius = base / Math.min(1, cam.aspect); cam.position.setFromSpherical(sph).add(look); cam.lookAt(look); };
+  return {
+    renderer: r,
+    show(name, over) {
+      if (cur) scene.remove(cur.group);
+      cur = Object.assign(SCENES[name](), over || {}); scene.add(cur.group); cur.group.updateMatrixWorld(true);
+      floor.visible = cur.ground !== null; if (floor.visible) floor.position.y = cur.ground;
+      const box = new THREE.Box3().setFromObject(cur.focus || cur.group), c = box.getCenter(new THREE.Vector3()), s = box.getSize(new THREE.Vector3()).length() * 0.6;
+      look.copy(c).add(new THREE.Vector3(...(cur.off || [0, 0, 0]))); base = s * (cur.zoom || 1) / Math.sin(cam.fov * D2R / 2);
+      sph.setFromVector3(new THREE.Vector3(...cur.dir)); lim = cur.ground === null ? [0.4, 2.3] : [0.3, 1.45]; place();
+      const all = new THREE.Box3().setFromObject(cur.group), e = all.getSize(new THREE.Vector3()).length() * 0.75, sc = key.shadow.camera;
+      sc.left = -e; sc.right = e; sc.top = e; sc.bottom = -e; sc.near = 1; sc.far = e * 8; sc.updateProjectionMatrix();
+      key.position.set(c.x - 1.3 * e, c.y + 2.6 * e, c.z + 1.7 * e); key.target.position.copy(c);
+    },
+    orbit(dt, dp) { sph.theta += dt; sph.phi = Math.min(lim[1], Math.max(lim[0], sph.phi + dp)); place(); },
+    size(w2, h2) { r.setSize(w2, h2, false); cam.aspect = w2 / h2; cam.updateProjectionMatrix(); place(); },
+    render() { r.render(scene, cam); }
+  };
+}
+
+// Page wiring: the gallery is live and can be turned; the other pictures are rendered once from the same model.
+const stageEl = document.getElementById('stage'), cv = document.getElementById('cv'), thumbs = [...document.querySelectorAll('#thumbs button')];
+const STILLS = [['s-pullup', 'pullup'], ['s-saddle', 'saddle'], ['s-usebar', 'pullup', { dir: [-1, 0.12, 0.42], zoom: 0.62, off: [0, 0, 0] }], ['s-usebb', 'barbell'], ['s-grip', 'grip']];
+function boot() {
+  const st = makeStage(cv, stageEl.clientWidth, stageEl.clientHeight, Math.min(window.devicePixelRatio || 1, 2)); window.__m3d = true;
+  let raf = 0, drag = null;
+  const draw = () => { if (!raf) raf = requestAnimationFrame(() => { raf = 0; st.render(); }); };
+  st.show('pair'); st.render();
+  thumbs.forEach(b => b.addEventListener('click', () => { thumbs.forEach(o => o.setAttribute('aria-pressed', o === b ? 'true' : 'false')); st.show(b.dataset.view); draw(); }));
+  cv.tabIndex = 0;
+  cv.addEventListener('pointerdown', e => { drag = [e.clientX, e.clientY]; cv.setPointerCapture(e.pointerId); document.getElementById('hint').hidden = true; });
+  cv.addEventListener('pointermove', e => { if (!drag) return; st.orbit((drag[0] - e.clientX) * 0.008, e.pointerType === 'touch' ? 0 : (drag[1] - e.clientY) * 0.006); drag = [e.clientX, e.clientY]; draw(); });
+  ['pointerup', 'pointercancel'].forEach(t => cv.addEventListener(t, () => { drag = null; }));
+  cv.addEventListener('keydown', e => { const d = { ArrowLeft: [-0.15, 0], ArrowRight: [0.15, 0], ArrowUp: [0, -0.1], ArrowDown: [0, 0.1] }[e.key]; if (d) { e.preventDefault(); st.orbit(d[0], d[1]); draw(); } });
+  new ResizeObserver(() => { st.size(stageEl.clientWidth, stageEl.clientHeight); draw(); }).observe(stageEl);
+  const off = makeStage(document.createElement('canvas'), 240, 180, 1), oc = off.renderer.domElement, rest = () => new Promise(res => setTimeout(res, 30));
+  (async () => {
+    for (const b of thumbs) {
+      off.show(b.dataset.view); off.render(); const u = 'url(' + oc.toDataURL('image/webp', 0.86) + ')'; b.style.backgroundImage = u;
+      if (b.dataset.view === 'pair') document.getElementById('dockimg').style.backgroundImage = u;
+      await rest();
+    }
+    off.size(1200, 900);
+    for (const [id, name, over] of STILLS) {
+      off.show(name, over); off.render(); const img = document.getElementById(id);
+      await new Promise(res => oc.toBlob(bl => { img.src = URL.createObjectURL(bl); img.hidden = false; res(); }, 'image/webp', 0.9));
+      await rest();
+    }
+    off.renderer.dispose(); off.renderer.forceContextLoss(); window.__stills = true;
+  })();
+}
+try { boot(); } catch (e) { stageEl.classList.add('off'); console.warn(e); }
+</script>
 <script>
 (function () {
-  var thumbs = document.querySelectorAll('.thumbs button');
-  var label = document.getElementById('stage-label');
-  thumbs.forEach(function (b) {
-    b.addEventListener('click', function () {
-      thumbs.forEach(function (o) {
-        var on = o === b;
-        o.setAttribute('aria-pressed', on ? 'true' : 'false');
-        document.getElementById(o.getAttribute('data-view')).toggleAttribute('hidden', !on);
-      });
-      label.textContent = b.getAttribute('data-label');
-    });
-  });
+  var dock = document.getElementById('dock'), buy = document.getElementById('buy'), end = document.getElementById('follow');
+  setTimeout(function () { if (!window.__m3d) document.getElementById('stage').classList.add('off'); }, 9000);
+  if (!('IntersectionObserver' in window)) return;
+  var past = false, atEnd = false;
+  function set() { var on = past && !atEnd; dock.classList.toggle('on', on); dock.setAttribute('aria-hidden', on ? 'false' : 'true'); dock.querySelector('a').tabIndex = on ? 0 : -1; }
+  new IntersectionObserver(function (e) { past = !e[0].isIntersecting && e[0].boundingClientRect.top < 0; set(); }).observe(buy);
+  new IntersectionObserver(function (e) { atEnd = e[0].isIntersecting; set(); }).observe(end);
 })();
 </script>
 
